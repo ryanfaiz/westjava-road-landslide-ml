@@ -26,7 +26,7 @@ outputs/
 **/.ipynb_checkpoints/
 
 # Keep only data files required by the runtime from notebook datasets
-data/raw/**
+!data/raw/
 !data/raw/chirps-v2.0.1981-2024.44yrs.tif
 data/processed/*
 !data/processed/dataset_clean_dedup.csv
