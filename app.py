@@ -31,12 +31,11 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_DIR = os.path.join(BASE_DIR, "models")
 DATA_DIR = os.path.join(BASE_DIR, "data")
 
-model_lr = joblib.load(os.path.join(MODEL_DIR, "landslide_model_lr.pkl"))
-model_svm = joblib.load(os.path.join(MODEL_DIR, "landslide_model_svm.pkl"))
-model_rf = joblib.load(os.path.join(MODEL_DIR, "landslide_model_rf.pkl"))
+model_lr = joblib.load(os.path.join(MODEL_DIR, "model_logistic_regression_tuned.pkl"))
+model_svm = joblib.load(os.path.join(MODEL_DIR, "model_svm_tuned.pkl"))
+model_rf = joblib.load(os.path.join(MODEL_DIR, "model_random_forest_tuned.pkl"))
 model_xgb = xgb.XGBClassifier()
-model_xgb.load_model(os.path.join(MODEL_DIR, "landslide_model_xgb.json"))
-scaler = joblib.load(os.path.join(MODEL_DIR, "spatial_scaler.pkl"))
+model_xgb.load_model(os.path.join(MODEL_DIR, "model_xgboost_tuned.json"))
 
 df_clean = pd.read_csv(os.path.join(DATA_DIR, "dataset_landslide_corridor_clean.csv"))
 
@@ -61,13 +60,11 @@ aspect_rad = np.radians(gdf_pts["aspect"])
 X_pts_prep = pd.DataFrame({
     "elevation": gdf_pts["elevation"],
     "slope": gdf_pts["slope"],
-    "rainfall": gdf_pts["rainfall"],
     "aspect_sin": np.sin(aspect_rad),
     "aspect_cos": np.cos(aspect_rad),
 })
-X_pts_scaled = pd.DataFrame(scaler.transform(X_pts_prep), columns=X_pts_prep.columns)
 
-gdf_pts["prob_lr"] = model_lr.predict_proba(X_pts_scaled)[:, 1]
+gdf_pts["prob_lr"] = model_lr.predict_proba(X_pts_prep)[:, 1]
 gdf_pts["prob_xgb"] = model_xgb.predict_proba(X_pts_prep)[:, 1]
 
 q20, q40, q60, q80 = np.quantile(gdf_pts["prob_xgb"], [0.20, 0.40, 0.60, 0.80])
@@ -264,15 +261,13 @@ def predict_multimodel(req: PredictRequest):
     input_raw = pd.DataFrame([{
         "elevation": req.elevation,
         "slope": req.slope,
-        "rainfall": req.rainfall,
         "aspect_sin": np.sin(asp_rad),
         "aspect_cos": np.cos(asp_rad),
     }])
-    input_scaled = pd.DataFrame(scaler.transform(input_raw), columns=input_raw.columns)
 
     models = [
-        ("Logistic Regression", model_lr.predict_proba(input_scaled)[0][1]),
-        ("Support Vector Machine", model_svm.predict_proba(input_scaled)[0][1]),
+        ("Logistic Regression", model_lr.predict_proba(input_raw)[0][1]),
+        ("Support Vector Machine", model_svm.predict_proba(input_raw)[0][1]),
         ("Random Forest", model_rf.predict_proba(input_raw)[0][1]),
         ("XGBoost", model_xgb.predict_proba(input_raw)[0][1]),
     ]
