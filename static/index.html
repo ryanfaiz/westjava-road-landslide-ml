@@ -967,10 +967,10 @@
           <div class="flex flex-col gap-1">
             <label for="input-node-index" class="font-label text-label-md text-light-on-surface-variant"
               data-design-text-token="label-md">
-              Pilih Index Titik Peta (0-631)
+              Pilih Index Titik Peta (0-<span id="node-index-max">--</span>)
             </label>
             <div class="flex items-center gap-2">
-              <input id="input-node-index" type="number" min="0" max="631" value="0"
+              <input id="input-node-index" type="number" min="0" max="0" value="0"
                 class="w-24 h-8 px-gutter-sm bg-light-surface border border-border-crisp rounded font-mono text-mono-sm text-light-on-surface tabular-nums focus:outline-none focus:border-cobalt-blue focus:ring-1 focus:ring-cobalt-blue">
               <button id="btn-autofill-index" data-component-id="button-secondary" data-component-type="button"
                 data-component-variant="secondary" type="button"
@@ -1037,28 +1037,28 @@
               class="flex flex-col gap-1">
               <span class="font-label text-label-sm text-light-on-surface-variant truncate"
                 data-design-text-token="label-sm">Elevation (m)</span>
-              <input id="input-elevation" type="number" step="0.01" value="652.25"
+              <input id="input-elevation" type="number" step="0.01" value="773.73"
                 class="w-full h-8 px-gutter-sm bg-light-surface border border-border-crisp rounded font-mono text-mono-sm text-light-on-surface tabular-nums focus:outline-none focus:border-cobalt-blue focus:ring-1 focus:ring-cobalt-blue">
             </label>
             <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text"
               class="flex flex-col gap-1">
               <span class="font-label text-label-sm text-light-on-surface-variant truncate"
                 data-design-text-token="label-sm">Slope (°)</span>
-              <input id="input-slope" type="number" step="0.01" value="7.99"
+              <input id="input-slope" type="number" step="0.01" value="2.75"
                 class="w-full h-8 px-gutter-sm bg-light-surface border border-border-crisp rounded font-mono text-mono-sm text-light-on-surface tabular-nums focus:outline-none focus:border-cobalt-blue focus:ring-1 focus:ring-cobalt-blue">
             </label>
             <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text"
               class="flex flex-col gap-1">
               <span class="font-label text-label-sm text-light-on-surface-variant truncate"
                 data-design-text-token="label-sm">Rainfall (mm/thn)</span>
-              <input id="input-rainfall" type="number" step="0.01" value="2914.77"
+              <input id="input-rainfall" type="number" step="0.01" value="3178.90"
                 class="w-full h-8 px-gutter-sm bg-light-surface border border-border-crisp rounded font-mono text-mono-sm text-light-on-surface tabular-nums focus:outline-none focus:border-cobalt-blue focus:ring-1 focus:ring-cobalt-blue">
             </label>
             <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text"
               class="flex flex-col gap-1">
               <span class="font-label text-label-sm text-light-on-surface-variant truncate"
                 data-design-text-token="label-sm">Aspect (° Azimuth)</span>
-              <input id="input-aspect" type="number" step="0.01" value="117.48"
+              <input id="input-aspect" type="number" step="0.01" value="268.56"
                 class="w-full h-8 px-gutter-sm bg-light-surface border border-border-crisp rounded font-mono text-mono-sm text-light-on-surface tabular-nums focus:outline-none focus:border-cobalt-blue focus:ring-1 focus:ring-cobalt-blue">
             </label>
           </div>
@@ -1126,8 +1126,7 @@
             <p id="dss-recommendation-text"
               class="font-body text-body-sm text-light-on-surface-variant text-pretty leading-relaxed"
               data-design-text-token="body-sm">
-              Curah hujan tinggi (2.914,77 mm/thn) pada elevasi 652,25 m meningkatkan tekanan pori tanah. Lakukan
-              inspeksi retaining wall dan normalisasi drainase tepi jalan.
+              Hasil rekomendasi akan tampil setelah prediksi Logistic Regression dijalankan.
             </p>
           </div>
         </article>
@@ -1146,7 +1145,7 @@
                 <span class="font-body text-body-sm text-light-on-surface-variant"
                   data-design-text-token="body-sm">Elevation</span>
                 <span id="chart-val-elev" class="font-mono text-mono-sm text-light-on-surface tabular-nums"
-                  data-design-text-token="mono-sm">652.25 m / -- m</span>
+                  data-design-text-token="mono-sm">773.73 m / -- m</span>
               </div>
               <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
                 <div id="chart-bar-elev" class="h-full bg-cobalt-blue rounded-full" style="width: 43%;"></div>
@@ -1158,7 +1157,7 @@
                 <span class="font-body text-body-sm text-light-on-surface-variant"
                   data-design-text-token="body-sm">Slope</span>
                 <span id="chart-val-slope" class="font-mono text-mono-sm text-light-on-surface tabular-nums"
-                  data-design-text-token="mono-sm">7.99° / --°</span>
+                  data-design-text-token="mono-sm">2.75° / --°</span>
               </div>
               <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
                 <div id="chart-bar-slope" class="h-full bg-risk-medium rounded-full" style="width: 22%;"></div>
@@ -1170,7 +1169,7 @@
                 <span class="font-body text-body-sm text-light-on-surface-variant"
                   data-design-text-token="body-sm">Rainfall</span>
                 <span id="chart-val-rain" class="font-mono text-mono-sm text-light-on-surface tabular-nums"
-                  data-design-text-token="mono-sm">2914.77 mm / -- mm</span>
+                  data-design-text-token="mono-sm">3178.90 mm / -- mm</span>
               </div>
               <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
                 <div id="chart-bar-rain" class="h-full bg-risk-high rounded-full" style="width: 78%;"></div>
@@ -1182,7 +1181,7 @@
                 <span class="font-body text-body-sm text-light-on-surface-variant"
                   data-design-text-token="body-sm">Aspect</span>
                 <span id="chart-val-aspect" class="font-mono text-mono-sm text-light-on-surface tabular-nums"
-                  data-design-text-token="mono-sm">117.48° / --°</span>
+                  data-design-text-token="mono-sm">268.56° / --°</span>
               </div>
               <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
                 <div id="chart-bar-aspect" class="h-full bg-light-secondary rounded-full" style="width: 33%;"></div>
@@ -1254,7 +1253,7 @@
             <h3 class="font-title text-title-sm text-light-on-surface mb-1" data-design-text-token="title-sm">Spatial
               IDW 5-Pixel Interpolation Engine</h3>
             <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-              Koordinat di luar 632 titik sampel koridor jalan provinsi diekstraksi secara dinamis menggunakan
+              Koordinat di luar <span id="sample-count">--</span> titik sampel koridor jalan provinsi diekstraksi secara dinamis menggunakan
               interpolasi Inverse Distance Weighting (IDW) berbasis 5 piksel DEM SRTM &amp; CHIRPS terdekat.
             </p>
           </div>
@@ -1278,6 +1277,10 @@
         throw new Error('Data layer peta gagal dimuat');
       }
       const { nodes: sampleNodes, roads: roadsGeoJson } = await layersResponse.json();
+      const maxNodeIndex = sampleNodes.length - 1;
+      document.getElementById('input-node-index').max = String(maxNodeIndex);
+      document.getElementById('node-index-max').textContent = maxNodeIndex.toLocaleString('id-ID');
+      document.getElementById('sample-count').textContent = sampleNodes.length.toLocaleString('id-ID');
       let wilayahGeoJson = { type: 'FeatureCollection', features: [] };
       try {
         const wilayahResponse = await fetch('/api/layers/wilayah-jawa-barat');
@@ -1687,7 +1690,7 @@
         });
       });
 
-      // Render 632 Titik Prediksi LR
+      // Render titik prediksi LR
       const nodeGroup = L.featureGroup();
       let nodeRadius = 4.5;
       let markerBatchIndex = 0;

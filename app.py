@@ -5,7 +5,9 @@ import joblib
 import numpy as np
 import pandas as pd
 import geopandas as gpd
+import rasterio
 import xgboost as xgb
+from rasterio.warp import transform as transform_coordinates
 from scipy.spatial import KDTree
 from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
@@ -37,32 +39,47 @@ model_rf = joblib.load(os.path.join(MODEL_DIR, "model_random_forest_tuned.pkl"))
 model_xgb = xgb.XGBClassifier()
 model_xgb.load_model(os.path.join(MODEL_DIR, "model_xgboost_tuned.json"))
 
-df_clean = pd.read_csv(os.path.join(DATA_DIR, "dataset_landslide_corridor_clean.csv"))
+df_clean = pd.read_csv(os.path.join(DATA_DIR, "processed", "dataset_clean_dedup.csv"))
 
 # Deteksi CRS otomatis (WGS84 vs UTM 48S)
-sample_x = float(df_clean["X"].dropna().iloc[0])
+sample_x = float(df_clean["x"].dropna().iloc[0])
 source_crs = "EPSG:4326" if -180.0 <= sample_x <= 180.0 else "EPSG:32748"
 
 gdf_pts = gpd.GeoDataFrame(
     df_clean,
-    geometry=gpd.points_from_xy(df_clean.X, df_clean.Y),
+    geometry=gpd.points_from_xy(df_clean.x, df_clean.y),
     crs=source_crs,
 ).to_crs("EPSG:4326")
 
 gdf_pts["latitude"] = gdf_pts.geometry.y
 gdf_pts["longitude"] = gdf_pts.geometry.x
 
+rainfall_file = os.path.join(DATA_DIR, "raw", "chirps-v2.0.1981-2024.44yrs.tif")
+with rasterio.open(rainfall_file) as rainfall_src:
+    if rainfall_src.crs is None:
+        raise ValueError(f"Rainfall raster has no CRS: {rainfall_file}")
+    rainfall_x, rainfall_y = transform_coordinates(
+        "EPSG:4326",
+        rainfall_src.crs,
+        gdf_pts.geometry.x.tolist(),
+        gdf_pts.geometry.y.tolist(),
+    )
+    rainfall_values = np.fromiter(
+        (sample[0] for sample in rainfall_src.sample(zip(rainfall_x, rainfall_y))),
+        dtype=float,
+        count=len(gdf_pts),
+    )
+    if not np.isfinite(rainfall_values).all():
+        raise ValueError(f"Rainfall raster contains invalid samples: {rainfall_file}")
+    if rainfall_src.nodata is not None and np.any(rainfall_values == rainfall_src.nodata):
+        raise ValueError(f"Rainfall raster has nodata values at sample locations: {rainfall_file}")
+gdf_pts["rainfall"] = rainfall_values
+
 # KD-Tree untuk Interpolasi IDW 5-Piksel
 spatial_tree = KDTree(gdf_pts[["latitude", "longitude"]].values)
 
 # Pre-compute probabilitas seluruh node & quantile cutoff
-aspect_rad = np.radians(gdf_pts["aspect"])
-X_pts_prep = pd.DataFrame({
-    "elevation": gdf_pts["elevation"],
-    "slope": gdf_pts["slope"],
-    "aspect_sin": np.sin(aspect_rad),
-    "aspect_cos": np.cos(aspect_rad),
-})
+X_pts_prep = gdf_pts[["elevation", "slope", "aspect_sin", "aspect_cos"]].copy()
 
 gdf_pts["prob_lr"] = model_lr.predict_proba(X_pts_prep)[:, 1]
 gdf_pts["prob_xgb"] = model_xgb.predict_proba(X_pts_prep)[:, 1]
@@ -145,7 +162,7 @@ class PredictRequest(BaseModel):
 
 @app.get("/api/layers")
 def get_map_layers():
-    """Mengirim 632 node LR dan vektor jalan provinsi ke Leaflet."""
+    """Mengirim node prediksi LR dan vektor jalan provinsi ke Leaflet."""
     global MAP_NODES_CACHE
     if MAP_NODES_CACHE is None:
         nodes = []
