@@ -184,7 +184,7 @@ def get_map_layers():
         MAP_NODES_CACHE = {"nodes": nodes, "roads": ROADS_GEOJSON}
     return JSONResponse(
         content=MAP_NODES_CACHE,
-        headers={"Cache-Control": "public, max-age=3600"},
+        headers={"Cache-Control": "no-store"},
     )
 
 

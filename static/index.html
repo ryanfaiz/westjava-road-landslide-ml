@@ -1275,7 +1275,7 @@
   <script>
     (async function () {
       // 1. Ambil node, jalan provinsi, dan batas wilayah dari FastAPI
-      const layersResponse = await fetch('/api/layers');
+      const layersResponse = await fetch('/api/layers', { cache: 'no-store' });
       if (!layersResponse.ok) {
         throw new Error('Data layer peta gagal dimuat');
       }
@@ -1828,6 +1828,11 @@
 
       async function loadByIndex(idx) {
         invalidatePredictionData();
+        const node = sampleNodes.find(n => n.idx === idx);
+        if (!node || !Number.isFinite(node.xgbProb)) {
+          setGISStatus('Error: data layer tidak memuat probabilitas XGBoost. Muat ulang halaman.');
+          return;
+        }
         const d = await (await fetch(`/api/node/${idx}`)).json();
         document.getElementById('input-lat').value = d.lat;
         document.getElementById('input-lon').value = d.lon;
@@ -1837,7 +1842,7 @@
         document.getElementById('input-aspect').value = d.aspect;
         setGISStatus(d.status);
         updateParameterChart(d);
-        updatePopup(sampleNodes.find(n => n.idx === idx));
+        updatePopup(node);
         map.setView([d.lat, d.lon], Math.max(map.getZoom(), 12));
         setPredictionReady(true);
       }
