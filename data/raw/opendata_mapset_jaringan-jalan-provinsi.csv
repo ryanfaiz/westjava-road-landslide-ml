@@ -1,0 +1,1224 @@
+OBJECTID,Nama Objek,Kode Unsur,Catatan ,Metadata Identifier,Spatial Reference System Identifier,Arah Jalan,Status Jalan,Fungsi Jalan,Sisem Jaringan Jalan,Jumlah Lajur,Pengelola Ruas Jalan,Kondisi Fisik,Kapasitas Muatan Sumbu Terberat (MST),Lokasi On/Off Ramp,Lokasi Black Spot,Lokasi Rest Area,Lalulintas Harian Rata-rata Tahunan,kelas jalan berdasarkan posisinya,Lebar Rata-rata Bahu Jalan,Lebar Rata-rata Perkerasan Jalan,Tipe Bahan,Pembatas Jalan,Spesifikasi Jaringan Jalan,Status Pembangunan Jalan,Jalan Tol,Peruntukan jalan,Volume Capacity Ratio (VCR),Wilayah Pelayanan Jalan,Tanggal SK,Jalan Layang,kelas jaringan jalan,SHAPE_Length
+1,Jl. Raya Laswi (Majalaya),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05902588010451016
+2,Jl. Raya Laswi (Ciparay),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02975322692164836
+3,Sp. Munjul - Ciparay,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.060224479732763465
+4,Jl. Raya Banjaran,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08041117349889763
+5,Jl. Elang Tirtayasa (Pamanukan),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014881278233587569
+6,Jl. Jend. Ahmad Yani (Subang),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03530857306873019
+7,Jl.Jl. H. Ikhsan (Pamanukan),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.003499433927077567
+8,Jl. Ion Martasasmita (Pamanukan),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008714682047739779
+87,Jl. Rumah Sakit,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0025909481128259778
+9,Jl. Raya Sukamelang (Subang),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011190544542280629
+10,Jl. Otto Iskandardinata,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0023173616533753534
+11,Jl. S. Parman (Subang),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0030594112112935384
+12,Jl. Mayjen. Sutoyo (Subang),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00934299373662523
+13,Jl. Arief Rachman Hakim,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00784609598477907
+14,Jl. Kapt. Tendean (Subang),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009850954552495399
+15,Jl. Dangdeur,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007916643362371687
+16,Jl. Kapten Hanafiah,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018159679593606134
+17,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10130003634026392
+18,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015538147005979152
+19,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00855424078191237
+428,Jl. Siliwangi (Cirebon),CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008659995538774478
+20,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006842353409645122
+21,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0017106880588124177
+22,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0003644522491160995
+23,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0014329790336393708
+24,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0031102081068576713
+25,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00007192886170118775
+26,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00035813914808802475
+27,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0004432015171948818
+28,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0017759029921452377
+29,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0012744170894708347
+30,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.002392894837944666
+31,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0005393351537942348
+32,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0010177966449175524
+33,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005570794185367685
+34,Jalan Tol Cisumdawu,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.570075769478077
+35,Jalan Tol Dawuan - Palimanan,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.37043131900063514
+36,Jalan Tol Sadang - Dawuan,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.364348562451018
+43,Jl. Soekarno-Hatta (Indramayu),CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016263186792397886
+37,Bandung - Banjaran (Dayeuhkolot),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05235255614063532
+38,Jl. Jend. Sudirman (Ciamis),CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04281535697300604
+39,Jl. Ir. H. Djuanda (Ciamis),CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.023682671073121307
+40,Banjar - Kalipucang,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3653478576276116
+41,Jl. Raya Banjarsari (Banjarsari),CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01949796848626127
+42,Jl. Mulia Asri (Indramayu),CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10191864895437953
+44,Indramayu - Lohbener,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05365109526709135
+45,Palimanan - Cadangpinggan,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1592787941378201
+46,Sadang - Purwakarta,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015993523892637047
+891,Jl. Siliwangi (Cirebon),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008659995538774478
+47,Jl. Jend. Ahmad Yani (Cikampek),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0441553778905977
+48,Jl. Raya Dawuan (Cikampek),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020844117127223238
+49,Jl. Proklamasi (Karawang),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008437712445446402
+50,Jl. Baros (Cimahi),CA02060160,Kota Cimahi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016347976615059764
+51,By Pass Jatibarang,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019353134946444275
+52,Jl. Dipenogoro (Cirebon),CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005517851079621862
+53,Jatiwangi - Kadipaten,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009073208484270533
+54,Jl. Raya Kadipaten,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018152572183166238
+60,Sukabumi Southern Ring Road,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.16448717704745885
+55,Jl. Raya Jatinangor (Jatinangor),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024240245010355106
+56,Jl. Raya Tanjungsari (Tanjungsari),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03344569294755787
+57,Jalan Tol Subang - Dawuan,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.37919202784295836
+58,Bogor Outer Ring Road,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2868950585602356
+59,Jalan Tol Padalarang - Ciranjang,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2485796879180215
+197,Jl. Ters. Ibrahim (Purwakarta),CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006314193031515012
+61,Jalan Tol Ciranjang - Sukabumi,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3027278249226022
+62,Jalan Tol Ciawi - Sukabumi,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.36940927967436027
+63,Nagrek - Batas Bandung/Garut,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025411540915373666
+64,Jl. Sp. Leuwigajah - Nanjung,CA02060160,Kota Cimahi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0018105902242074548
+65,Jl. Jend. Gatot Subroto,CA02060160,Kota Cimahi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014930107047807338
+66,Batas Garut/Bandung - Limbangan,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05465908296260324
+67,Jl. Raya Ciawi (Ciawi),CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020054276752003254
+68,Cileunyi - Nagreg 2,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05548902611941235
+69,Batas Tasikmalaya/Ciamis - Ancol,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08865692746446147
+70,Rajapolah - Batas Tasikmalaya/Ciamis,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03288384548730677
+71,Jl. Dr. Tobing (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022720515270959526
+512,Jl. Proklamasi (Karawang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008437712445446402
+72,Jl. Perintis Kemerdekaan (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.037421916895922586
+73,Jl. Sutisna Sanjaya (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0172836386608616
+74,Jl. Garuda (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05024236274280511
+81,Jl. Raya Limbangan,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008587119170980907
+84,Jl. Bhayangkara (Pelabuhan Ratu),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.029378656971767045
+85,Jl. Raya Cisolok (Pelabuhan Ratu),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017311841228369207
+75,Batas Depok - Bogor,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1221428964030148
+76,Jl. Raya Sagaranten,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004165969729433139
+77,Jl. Gudang,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007420718144798762
+78,Sukabumi - Sagaranten,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0004521228316890126
+79,Sukabumi - Sagaranten,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0004521222428721793
+80,Sagaranten - Tegalbuleud,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4270902736257017
+82,Gandaria - Cilodong/Batas Depok,CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07974256962293916
+83,Batas Banten (Ciputat) - Batas Depok/Bogor,CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06675631023547145
+86,Jl. Perintis Kemerdekaan (Cibadak),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013214507537908008
+88,Jl. Raya Sukanagara (Sukanagara),CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01818047714502532
+89,Jl. Raya Sukanagara (Sindangbarang),CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017590147311798806
+90,Jl. Jend. Sudirman,CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024145420731626777
+91,Jl. Jend. Sudirman,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02416298217998719
+92,Jl. Terusan Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01813231755333339
+93,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0010067874027665934
+111,Cilodong/Batas Depok-Bogor,CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.030473214359442977
+94,Batas Bandung/Garut - Garut,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05813057713593282
+95,Jalan Lingkar Waduk Darma,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028714848874862423
+96, ,CA02060160, ,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0002644718420187293
+97, ,CA02060160, ,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0005508878905231669
+98,Jl. Siliwangi,CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020533848938452493
+99,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008937549213974196
+100,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0002939953960079647
+101,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001317164564073436
+102,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0001689547094233375
+103,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00032917539881271096
+104,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008478355129674002
+105,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008026491543797782
+106,Jl. Pasteur,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0011011840495777883
+107,Jembatan Pasupati,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014448808626683457
+108,Jl. Dipenogoro,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0104092950243282
+109, ,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001955884234799854
+110,Jalan Tol Jagorawi,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.601141797548791
+112,Ciawi - Benda,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13328263619787653
+123,Jl. Raya Kedunghalang,CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028799096948188
+113,Jl. Raya Tajur (Bogor - Ciawi),CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04674537015989322
+114,Jl. Raya Ciawi (Bogor),CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02044821696717993
+122,Cilodong - Bogor,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09915661708463623
+115,Ciawi - Cisarua,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08752205261786458
+116,Jl. Ir. H. Djuanda,CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006258665144175009
+117,Jl. Otto Iskandardinata (Bogor),CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006835045804485946
+118,Jl. Veteran (Bogor),CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005499546935878418
+119,Jl. Kapten Muslihat (Bogor),CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004771101260631447
+120,Jl. Pemuda,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008789172191731595
+121,Jl. Siliwangi,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008378446185117688
+124,Jl. Pajajaran,CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.057934789042460716
+125,Cisaat - Cibadak (Sukabumi),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09331433824151296
+138,Jl. Dipenogoro (Bekasi),CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014057047943236582
+126,Parungkuda - Cicurug,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08020793476141841
+127,Jl. Siliwangi (Cicurug),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011948094074240169
+128,Cicurug - Benda,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025632085578341395
+129,Jl. Siliwangi (Parungkuda),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008314637748364091
+130,Jl. Suryakencana (Cibadak),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01245158449652606
+1184,Jl. Jend. Sudirman,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01138527939475479
+131,Cibadak - Parungkuda,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018376862590101715
+132,Jl. Raya Siliwangi (Cibadak),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014656459868471612
+133,Jl. Arief Rahman Hakim,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010662379507161536
+134,Jl. Raya Cisaat,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.021140540010471023
+135,Jalan Tol Jakarta-Cikampek,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.922101069200009
+136,Jl. Jend. Ahmad Yani,CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028474915202102356
+137,Jl. Sultan Agung,CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03215308744154143
+1191,Cikadu - Kebon Muncang - Bts. Kabupaten Bandung/Cianjur,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1952221167269904
+1192,Cibeber - Sukanagara,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.22896223987173261
+1193,Sp. Pancuh Tilu - Cikadu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.16514311545742946
+139,Jl. Cut Mutia (Bekasi),CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02804400096538929
+140,Tanjungsari - Sumedang,CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07433037895923764
+160,Bandung - Cileunyi,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017822342558778247
+141,Jatinangor - Tanjungsari,CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04462441879164466
+143,Jl. Raya Bandung,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04529080013769142
+147,Jl. Dipenogoro (Tambun),CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.036070996097466
+148,Sukabumi - Sagaranten,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.40992848668298065
+149,Jl. Suryakencana,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001243654118135591
+142,Cianjur - Cipanas,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14947077761409094
+161,Jl. Raya Ujungberung,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020075779244825752
+144,Cianjur - Gekbrong (Batas Cianjur/Sukabumi),CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11277609906552705
+145,Jl. Ir. H. Juanda,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016151350678147006
+146,Jl. Dr. Muwardi,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018862861811069984
+155,Jl. Sindangbarang,CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.021804566136498543
+150,Jl. Bhayangkara,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025412487109824817
+151,Cukul (Batas Bandung/Garut) - Cisewu - Sukarame -*,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5028292345243497
+152,Banjaran - Pangalengan,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18640018098608652
+156,Jl. Raya Dramaga,CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01619758740930049
+157,Jl. Gunung Batu (Bogor),CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012737372357798149
+158,Jl. Raya Sindanglaya (Bandung),CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.029088652966612796
+159,Jl. Raya Rancaekek (Rancaekek),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01845962105135213
+212,Jl. By Pass Jomin (Cikampek),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016867034075035627
+153,Pangalengan - Cukul (Batas Garut),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1173493885246459
+154,Bogor - Leuwiliang,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15662660463511044
+162,Jl. Raya Cipadung,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011496673915428173
+163,Jl. Raya Cibitu (Bandung),CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009782362304345388
+164,Jl. Raya Cileunyi (Cileunyi-Jatinangor),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005390785093620539
+165,Jl. Raya Cileunyi,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04210183462369859
+166,Jl. Raya Cipacing (Cileunyi),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01402866816237776
+179,Citarum - Cipeuyeum,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.036531102819183495
+167,Cileunyi - Nagrek 1,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10881957838877164
+184,Jl. Raya Purwakarta (Padalarang),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007566548350118868
+185,Jl. Surotokunto (Karawang),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01978529002030403
+168,Jl. Pangeran Kornel (Sumedang),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03338240069135671
+169,Sumedang - Cijelag,CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2779423730300683
+170,Jl. Prabu Geusan Ulun (Sumedang),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010735719460577959
+171,Jl. Abdurahman (Sumedang),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012874175949202565
+172,Batas Subang/Karawang - Pamanukan,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.28573613760204836
+173,Lohbener - Sewo,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3960491596381752
+174,Pamanukan - Sewo,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10482219856667421
+175,Jl. H. Syahbana (Pamanukan),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0034897239289162748
+176,Citarum - Cianjur,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12921109706831183
+186,Karawang - Cikampek,CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09795479430671516
+177,Jl. Raya Rajamandala (Rajamandala),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14968970349409388
+178,Rajamandala - Citarum,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.026002081026116577
+195,Jl. Ibrahim (Purwakarta),CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004780318948092094
+196,Jl. Jend. Sudirman (Purwakarta),CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007679417121709513
+180,Jl. Soekarno-Hatta (Timur),CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11164548715176047
+181,Jl. Raya Cibeureum,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03392421772160787
+182,Cisomang - Padalarang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2084212842040386
+183,Jl. Raya Padalarang (Padalarang),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0296643845599308
+187,Bandung - Padalarang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0380215368440814
+188,Jl. Raya Cimahi (Cimahi),CA02060160,Kota Cimahi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016231000348819996
+189,Jl. Raya Cibabat (Cimahi),CA02060160,Kota Cimahi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022429420575062517
+190,Jl. Veteran/Tuparev (Purwakarta),CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0175482012353662
+191,Cisomang - Purwakarta,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17150849603294496
+192,Jl. Jend. Ahmad Yani (Purwakarta),CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018035843146278947
+193,Jl. Basuki Rahmat,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011795463110693457
+194,Jl. RE. Martadinata (Purwakarta),CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00721870176625207
+198,Cikarang - Karawang,CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08414974385863375
+199,Jl. Bhayangkara (Bekasi),CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013845814934353962
+200,Jl. Pangkal Perjuangan (Karawang),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02053539775739594
+201,Jl. Tuparev I (Karawang),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012660057061074984
+202,Jl. Jend. Ahmad Yani (Karawang),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018335698148256654
+203,Jl. Bhayangkara I (Karawang),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015342118860638252
+204,Jl. Prof. M. Yamin,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008928955408094316
+213,Jl. Jend. Sudirman (Cikampek),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02304096021229415
+205,Sumber - Mandirancan,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03929665773957267
+206,Cilimus - Batas Kuningan/Cirebon,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02453554472741364
+207,Talaga - Kirisik (Batas Majalengka/Sumedang),CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.20707698519146145
+208,Jl. Cikampek - Batas Subang/Karawang,CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008770490633344959
+209,Cikampek - Batas Subang/Karawang,CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06679933997191684
+210,Jl. Ir. H. Djuanda (Cikampek),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02369399878613978
+211,Jl. Raya Jatisari (Cikampek),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019109308871733077
+214,Batas Karawang/Purwakarta - Sadang,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09168229817423007
+215,Gekbrong (Batas Sukabumi/Cianjur) - Sukabumi,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09515477664736267
+216,Jl. Letjen Kosasih,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02381657119969922
+217,Jl. Raya Cibolang,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014120786599260055
+218,Jl. KH. Sanusi,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010415621436491886
+219,Jl. Jenderal Ahmad Yani,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0015004333144643335
+220,Jl. Fatahillah (Cikarang),CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02151533420006568
+226,Jl. Hasanudin (Tambun),CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.027828401978662817
+227,Fly Over Cikarang (Cikarang),CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007674487080028319
+228,Jl. RE. Martadinata (Cikarang),CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010524709639485277
+229,Jl. Raya Cibitung (Cikarang),CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03127417910438495
+221,Cisarua - Puncak,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10032007518522071
+267,Eks Jalan Tol Rajamandala,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0239984634407035
+222,Cipanas - Puncak,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06312485430646533
+223,Jl. Raya Cipanas,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009455789044829742
+224,Jl. Raya Cisarua,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009811167585336629
+225,Jl. Jend. Gatot Subroto (Cikarang),CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.030513540403050654
+230,Cirebon - Losari,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.25826028007830415
+268,Eks Jalan Tol Rajamandala,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018131578394615346
+231,Cirebon - Singakerta,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.16845699285867838
+242,Palimanan - Prapatan,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07155477994653335
+232,Cirebon - Palimanan,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07910500986306931
+233,Jl. Kapten Sadikun,CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010028868553089633
+234,Jl. Kesunean,CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024422731359765866
+235,Jl. Kalijaga (Cirebon),CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01240028582218779
+236,Cijelag - Kadipaten,CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02658803303406192
+243,Jl. Palimanan 1,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0009127074114024671
+244,Jl. Palimanan 2,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004370097799893663
+237,Jatiwangi - Kadipaten,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08363766615502329
+238,Jl. Raya Jamblang,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00971414049456418
+239,Jl. Sisingamaharaja (Cirebon),CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005428559201084434
+240,Jl. Benteng,CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005740992555599792
+241,Jl. Yos Soedarso (Cirebon),CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011320924341186096
+245,Jl. Raya Klangenan,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010090010498990012
+275,Jl. Raya Jasinga,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012510479986757524
+468,Jl. Elang Tirtayasa (Pamanukan),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014881278233587569
+246,Cadangpingan - Jatibarang,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1254189253318817
+249,Singakerta - Karangampel,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09120905061664601
+371,Jl. Perintis Kemerdekaan,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028197095416133546
+247,Prapatan - Jatiwangi,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12270229563799173
+248,Karangampel - Lingkar Indramayu,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09883518432323017
+372,Pasirhayam - Sp3. Perintis Kemerdekaan,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006595839806936274
+250,Ancol - Ciamis,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06959318611776578
+251,Jl. RE. Martadinata (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022871192079394965
+252,Jatibarang - Lohbener,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07220586487400821
+253,Jl. Raya Indihiang (Indihiang),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02745852201427253
+254,Jl. Moch. Hatta (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00925214493432854
+255,Jl. Jend. Ahmad Yani (Ciamis),CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.044349928716769044
+258,Rajapolah - Tasikmalaya,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04094341176884637
+259,Jl. Raya Rajapolah (Rajapolah),CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02372211004348798
+260,Malangbong - Batas Tasikmalaya/Garut,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0389636070128665
+261,Jl. Raya Malangbong (Malangbong),CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00993448320391951
+262,Banjar - Batas Jawa Tengah,CA02060160,Kota Banjar,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0322921478890981
+256,Ciamis - Banjar,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15399320750598838
+263,Jl. Raya Majenang (Banjar),CA02060160,Kota Banjar,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022402234193793707
+257,Batas Tasikmalaya/Garut - Rajapolah,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.147538998440621
+264,Jl. Raya Banjar (Banjar),CA02060160,Kota Banjar,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024703329852562187
+265,Limbangan - Malangbong,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1433617269349832
+266,Kuningan - Cipasung,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18191349043872282
+269,Karangampel - Jatibarang,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15792482933728857
+270,Jl. Raya Ciamis (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02620880593028647
+271,Tasikmalaya - Ancol,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009097206858322476
+429,Pajajaraan,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020120007435070787
+272,Jalan Tol Kanci,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.20596501550626395
+273,Leuwiliang - Jasinga,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2352683087353778
+274,Jasinga - Cigelung,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.059868221453753236
+276,Cisolok - Cibareno (Batas Sukabumi/Banten),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0770305945616435
+277,Sp. Karang Hawu - Cikotok (Batas Banten),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.19473852234590724
+278,Simpang Karang Hawu - Cisolok,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03627945824955103
+279,Bagbagan - Jampang Kulon,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.49201119067836374
+343,Bagbagan - Pelabuhan Ratu (Jl. Raya Pelabuhan Rat*,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03179720620757807
+280,Jampang Kulon - Surade,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07722556843895736
+287,Bandung (Kopo) - Soreang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07304787233203215
+430,Abdurahman Saleh,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009101098157252907
+431,Jl. Pajajaran-Bandara Husein,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010374123270959698
+281,Surade - Ujung Genteng,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1294578571259023
+282,Jampang Tengah - Kiara Dua,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3320174000225856
+288,Nagreg - Batas Bandung/Garut,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024234748978504132
+513,Jl. Baros (Cimahi),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016347976615059764
+283,Batas Bandung/Garut - Garut,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12283253809095983
+293,Cidaun - Naringgul - Batas Cianjur/Bandung,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.35541463529432155
+294,Ciwidey - Rancabali,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13931622940125762
+295,Jalan Raya Patenggang (Rancabali),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0037789937257240915
+358,Wanayasa - Batas Purwakarta/Subang,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04187394935106692
+284,Garut - Batas Garut/Tasikmalaya,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14859098787813202
+285,Garut - Cikajang,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.21501386368708714
+655,Jl. Jend. Ahmad Yani (Purwakarta),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018035843146278947
+286,Batujajar - Soreang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1441584149513253
+289,Cikembar - Jampang Tengah,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12910233652205833
+290,Sukanagara - Sindangbarang,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5280966286624119
+291,Cibeber - Sukanagara,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.28313767274664087
+292,Rancabali - Batas Cianjur,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17644807352122452
+296,Soreang - Ciwidey,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07136992243145049
+297,Jl. Raya Ciwidey,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01296317508656033
+298,Jl. Raya Soreang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05670964418102464
+322,Jl. Raya Lembang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01795790118250882
+299,Cikajang - Sumadra,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1133346877251129
+300,Cikajang - Pameungpeuk,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5110614239581962
+301,Batas Garut/Tasikmalaya - Singaparna,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2235487317197341
+367,Cibubur - Cileungsi (Depok),CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025554219912424084
+302,Parung - Batas Tanggerang/Bogor,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07438224593588616
+303,Jl. Mayor Oking (Cibinong),CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03005536115519796
+304,Jl. Mayor Oking (Citeureup),CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00947747827274576
+305,Jl. Raya Leuwiliang,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011413760754006536
+306,Cibadak - Cikidang - Pelabuhan Ratu,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3244383294439053
+307,Jl. Siliwangi (Pelabuhan Ratu - Sp. Kr. Hawu,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010354675750709894
+308,Jl. Raya Citepus (Pelabuhan Ratu),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06748564462556905
+309,Jl. Kidang Kencana (Pelabuhan Ratu),CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015074243591990012
+310,Sukabumi - Cikembar,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02829208961538951
+311,Cikembang - Bagbagan,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.29650435241714485
+328,Pameungpeuk - Cilauteureum,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.043935987618356084
+312,Jl. Raya Batujajar,CA02060160,Kota Cimahi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03866499801297513
+313,Cileungsi - Cibeet,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3973458243318952
+314,Cibarusah - Cibuncil,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012620606370289325
+315,Cikarang - Cibarusah,CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.22422156580820615
+316,Majalengka - Talaga,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.21525765511165848
+317,Cikamurang - Jangga,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2939140431430481
+318,Jl. Letjend Suwarto (Banjar),CA02060160,Kota Banjar,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012929877299737057
+319,Jl. Raya Batulawang (Banjar),CA02060160,Kota Banjar,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.047024099460616475
+320,Tanjung Pura - Batujaya,CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3697238904412955
+321,Subang - Batas Bandung/Subang,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.24684566702071908
+656,Jl. Basuki Rahmat,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011795463110693457
+323,Jl. Raya Pelabuhan (Sukabumi),CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07666063798653856
+324,Jl. Kartini (Bekasi),CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01947738474441095
+332,Sp. Purwakarta - Jatilluhur,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07609143865728463
+325,Lembang - Batas Subang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07091716567164054
+333,Jl. Kapten Halim,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013958340094551821
+352,Cimareme - Batujajar,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03537005348835177
+326,Sumedang - Situraja,CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12180098659257092
+327,Sumedang - Cikaramas (Batas Subang/Sumedang),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18956916363837478
+657,Jl. RE. Martadinata (Purwakarta),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00721870176625207
+329,Leles - Cibatu - Sasakbeusi,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.16276416447937306
+330,Jalan Cagak - Cikaramas (Batas Subang/Sumedang),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.19689378279296021
+331,Jalan Tol Padaleunyi,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.531840741079453
+353,Jl. Kopo,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0179272262425364
+334,Purwakarta - Wanayasa,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17750722776307853
+658,Jl. Ibrahim (Purwakarta),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004780318948092094
+335,Pagaden - Subang,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10900546245441751
+336,Subang - Bantarwaru (Batas Subang/Indramayu),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0808862049747489
+354,Jl. Moh. Toha,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013303419220282124
+659,Jl. Jend. Sudirman (Purwakarta),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007679417121709513
+337,Jalan Cagak - Batas Subang/Purwakarta,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11781987034556105
+338,Jl. Wanayasa,CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008824278645790579
+339,Cikijing - Cipasung (Batas Kuningan/Majalengka),CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017634325368442737
+340,Selajambe - Cibogo - Cibeet (Via Jalan Baru),CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3599945295692981
+341,Cimaragas - Banjar,CA02060160,Kota Banjar,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08070393309226309
+342,Kemang - Kedunghalang ( Jl. Soleh Iskandar),CA02060160,Kota Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07117030228171928
+344,Cibadak - Cikembang,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06773225623660804
+345,Jl. A. Yani (Pagaden),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.031207717038732884
+346,Jl. Raya Kamarung (Pagaden),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008930773094078921
+355,Jl. Pasirkaliki,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019816209146433936
+660,Jl. Ters. Ibrahim (Purwakarta),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006314193031515012
+347,Jl. Pamanukan - Pagaden,CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15871154994500206
+348,Subang - Batas Purwakarta/Subang (Cipeundeuy),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.22891783360517656
+349,Jl. Mesjid Agung (Subang),CA02060160,Kabupaten Subang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0034965471149323254
+350,Cikamurang - Bantarwaru (Batas Indramayu/Subang),CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.24857960743782595
+351,Jl. Sukajadi,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.026332640844743956
+514,By Pass Jatibarang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019353134946444275
+356,Bandung - Lembang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03254783208984582
+357,Purwakarta - Batas Karawang/Purwakarta (Curug),CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10204560814072801
+368,Cibubur - Cileungsi (Bekasi),CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02794972610646813
+515,Jl. Dipenogoro (Cirebon),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005517851079621862
+359,Sadang - Cipeundeuy (Batas Purwakarta/Subang),CA02060160,Kabupaten Purwakarta,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11132590941901048
+369,Cibubur - Cileungsi (Bogor),CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.040156395176951805
+516,Jatiwangi - Kadipaten,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009073208484270533
+360,Kosambi - Batas Karawang/Purwakarta (Curug),CA02060160,Kabupaten Karawang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10466192991600813
+361,Jl. Didi Sukardi,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012420213916751266
+362,Jl. Raya Baros,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.029601695532942274
+363,Jl. Otto Iskandardinata,CA02060160,Kota Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012287878987927792
+730,Eks Jalan Tol Rajamandala,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0239984634407035
+364,Spg 3 Perintis Kemerdekaan (Pasar Hayam) - Cibeber,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09208424639173379
+365,Jl. Raya Cibeber,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02185281360049087
+366,Bekasi - Narogong,CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03969930391284117
+370,Narogong - Cibinong,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18404604787816217
+373,Jl. Siliwangi (Bekasi),CA02060160,Kota Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05985414140492496
+374,Weru - Sumber,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06674057310719678
+376,Ciledug - Losari,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0963407400672734
+375,Cirebon - Halimpu (Batas Kuningan/Cirebon),CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1334812147786271
+384,Waled (Batas Kuningan/Cirebon) - Ciledug,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07275122317570581
+377,Caracas - Mandirancan (Batas Kuningan/Cirebon),CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08508892403000749
+378,Sumber - Batas Majalengka/Cirebon,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08758591682152236
+517,Jl. Raya Kadipaten,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018152572183166238
+379,Batas Majalengka/Cirebon - Cigasong,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17829148992208815
+523,Sukabumi Southern Ring Road,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.16448717704745885
+380,Kuningan - Cilimus,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10424642629371544
+381,Olered - Luragung,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07675214733199467
+437,Majalaya - Cijapati,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04747819287043072
+382,Ciawigebang - Waled,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15845557920484654
+383,Kuningan - Ciawigebang,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1095258210070045
+385,Situraja - Darmaraja,CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10509586445037782
+390,Jl. Soekarno-Hatta (Barat),CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.054630286385038584
+391,Jl. Nurtanio (Bandung),CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009689197437547405
+392,Jl. Elang Raya (Bandung),CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004320118909247157
+386,Majalengka - Kadipaten,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12331461744093675
+393,Jl. Rajawali Barat (Bandung),CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009003615028041473
+524,Jalan Tol Ciranjang - Sukabumi,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3027278249226022
+525,Jalan Tol Ciawi - Sukabumi,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.36940927967436027
+387,Cijelag - Cipanas Lama (Batas Indramayu/Sumedang),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17792386984598527
+388,Cinunuk - Cileunyi (Jl. Laboratorium),CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011617957762416755
+389,Parakan Muncang - Nagrog (B,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03833677422080759
+394,Darmaraja - Wado (Batas Sumedang/Garut),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1279196318084892
+407,Jl. PHH. Mustofa (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022861856157663993
+469,Jl. Jend. Ahmad Yani (Subang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03530857306873019
+395,Wado - Kirisik (Batas Sumedang/Majalengka),CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10160948082907122
+396,Talaga - Cikijing,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06773807537193233
+397,Batas Majalengka/Indramayu - Jatibarang,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1274618565130758
+398,Cipanas Lama (Batas Indramayu/Sumedang) - Cikamur*,CA02060160,Kabupaten Indramayu,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005041611862668015
+417,Jalan Tol Cipularang,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5286147544155821
+470,Jl.Jl. H. Ikhsan (Pamanukan),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.003499433927077567
+471,Jl. Ion Martasasmita (Pamanukan),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008714682047739779
+472,Jl. Raya Sukamelang (Subang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011190544542280629
+473,Jl. Otto Iskandardinata,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0023173616533753534
+399,Singaparna - Tasikmalaya,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09925946275403173
+400,Cikijing - Cageur (Batas Ciamis/Majalengka,CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.047162817400184326
+401,Kadipaten - Batas Majalengka/Indramayu),CA02060160,Kabupaten Majalengka,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.23629512851013365
+402,Tasikmalaya - Karangnunggal,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.33976188867310697
+403,Ciamis - Kawali,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17347442044556288
+474,Jl. S. Parman (Subang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0030594112112935384
+475,Jl. Mayjen. Sutoyo (Subang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00934299373662523
+476,Jl. Arief Rachman Hakim,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00784609598477907
+404,Tasikmalaya - Manonjaya - Panaekan/Goler,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15221061567115096
+405,Jl. Otto Iskandardinata (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004130940874554114
+406,Jl. Dr. Sukarjo (Tasikmalaya),CA02060160,Kota Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006653168434049711
+477,Jl. Kapt. Tendean (Subang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009850954552495399
+408,Malangbong - Batas Garut/Sumedang,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07713366726207747
+409,Kawali - Cageur (Batas Ciamis/Kuningan),CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2156992605901525
+410,Jl. Parungsari (Banjar),CA02060160,Kota Banjar,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004745641913615204
+411,Cipatujah - Kalapagenep,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.37533372749779514
+420,Kalipucang - Majingklak,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07626705340403384
+421,Sumadra - Bungbulang,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3304782244540563
+412,Cimerak - Kalapagenep,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1120863996187526
+413,Pangandaran - Cimerak,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.33982091926504554
+414,Karangnunggal - Cipatujah,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.24700432003940095
+422,Jalan Tol Pondok Indah,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.25457888799619377
+423,Jl. Pilang Sari (Cirebon),CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016357366762348398
+424,Jl. Brigjen. Dharsono 1,CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03683858950536839
+478,Jl. Dangdeur,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007916643362371687
+415,Kalipucang - Pangandaran,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12646899770680123
+416,Jl. Raya Pangandaran (Pangandaran),CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01782664488290943
+418,Jalan Tol Dalam Kota,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06101085575090877
+419,Jalan Tol Jatiasih - Cikunir,CA02060160,Crossing,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05430001812243426
+425,Jl. Jend. Ahmad Yani,CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03518311488486906
+426,Jl. Slamet Riyadi,CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0019093767059097091
+427,Jl. Panyindangan,CA02060160,Kota Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.002571418282561017
+432,Jl. Dr. Setiabudi,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.055334904255602876
+433,Jl. Sukawangi,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0015580290187813086
+434,Jl. Terusan Buah Batu,CA02060160,Kota Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02018572078898823
+435,Jl. Batas Cimahi - Cisarua - Lembang,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12081295925670923
+436,Buahbatu - Bojongsoang - Sp. Munjul,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025701821262632946
+479,Jl. Kapten Hanafiah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018159679593606134
+480,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10130003634026392
+438,Cijapati - Batas Bandung/Garut,CA02060160,Kabupaten Bandung,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08786826578294434
+439,Jl. Kolonel Masturi (Cimahi),CA02060160,Kota Cimahi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03624159229287851
+440,Parung Panjang - Bunar,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.24469181035979362
+441,Jl. Moch Toha (Parung Panjang),CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01796670563293146
+442,Jl. Tole Iskandar,CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03073283084148761
+443,Jl. Margonda Raya (Depok),CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.049126989887844794
+444,Jl. Akses UI (Depok),CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.029805810115905194
+481,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015538147005979152
+526,Nagrek - Batas Bandung/Garut,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025411540915373666
+445,Cikembar - Cikembang,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0924432823717633
+449,Cidaun - Cisela,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08894810973275494
+446,Surade - Tegal Buleud,CA02060160,Kabupaten Sukabumi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2699696473129663
+447,Sindangbarang - Agrabinta - Tegalbuleud,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4242440051656934
+448,Sindangbarang - Cidaun,CA02060160,Kabupaten Cianjur,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.22977590045179086
+527,Jl. Sp. Leuwigajah - Nanjung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0018105902242074548
+450,Kadungora - Batas Bandung/Garut (Cijapati),CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1040984185988304
+498,Jalan Tol Dawuan - Palimanan,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.37043131900063514
+451,Cijayana - Rancabuaya - Cilaki,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1741641425376325
+499,Jalan Tol Sadang - Dawuan,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.364348562451018
+528,Jl. Jend. Gatot Subroto,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014930107047807338
+452,Sp. Cilauteureum - Cijayana,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18154593462956298
+453,Pameungpeuk - Miramareu - Cikaengan,CA02060160,Kabupaten Garut,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2826989591954409
+454,Cipatujah Cikaengan,CA02060160,Kabupaten Tasikmalaya,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11812749651877956
+455,Kalipucang - Batas Jabar/Jateng,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006613592599600233
+458,Cibingbin - Banjarharja,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04376896016206646
+539,Jl. Raya Sagaranten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004165969729433139
+456,Panaekan/Goler - Cimaragas - Batas Kota Banjar,CA02060160,Kabupaten Ciamis,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0706399828814045
+459,Ciledug - Bantarsari (Batas Jabar/Jateng,CA02060160,Kabupaten Cirebon,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01231867877499864
+461,Sp. Jl. Tole Iskandar - Pondok Rajeg,CA02060160,Kota Depok,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.051456127814839596
+506,Jl. Soekarno-Hatta (Indramayu),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016263186792397886
+540,Jl. Gudang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007420718144798762
+541,Sukabumi - Sagaranten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0004521228316890126
+542,Sukabumi - Sagaranten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0004521222428721793
+543,Sagaranten - Tegalbuleud,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4270902736257017
+457,Luragung - Cibingbin,CA02060160,Kabupaten Kuningan,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13947628169361181
+507,Indramayu - Lohbener,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05365109526709135
+460,Lebakjati - Rancakalong - Selaawi,CA02060160,Kabupaten Sumedang,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1057290908480573
+511,Jl. Raya Dawuan (Cikampek),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020844117127223238
+462,Pondok Rajeg - Harapan Jaya - Cibinong,CA02060160,Kabupaten Bogor,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07832985603946935
+464,Jl. Raya Laswi (Majalaya),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05902588010451016
+463,Pasir Gombong - Lemahabang,CA02060160,Kabupaten Bekasi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14030877684581022
+465,Jl. Raya Laswi (Ciparay),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02975322692164836
+466,Sp. Munjul - Ciparay,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.060224479732763465
+467,Jl. Raya Banjaran,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08041117349889763
+482,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00855424078191237
+483,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006842353409645122
+484,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0017106880588124177
+485,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0003644522491160995
+486,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0014329790336393708
+487,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0031102081068576713
+488,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00007192886170118775
+489,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00035813914808802475
+490,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0004432015171948818
+491,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0017759029921452377
+492,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0012744170894708347
+493,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.002392894837944666
+494,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0005393351537942348
+495,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0010177966449175524
+496,Jalan Tol Soroja (Soreang - Pasir Koja),CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005570794185367685
+497,Jalan Tol Cisumdawu,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.570075769478077
+500,Bandung - Banjaran (Dayeuhkolot),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05235255614063532
+501,Jl. Jend. Sudirman (Ciamis),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04281535697300604
+502,Jl. Ir. H. Djuanda (Ciamis),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.023682671073121307
+503,Banjar - Kalipucang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3653478576276116
+504,Jl. Raya Banjarsari (Banjarsari),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01949796848626127
+505,Jl. Mulia Asri (Indramayu),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10191864895437953
+508,Palimanan - Cadangpinggan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1592787941378201
+509,Sadang - Purwakarta,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015993523892637047
+510,Jl. Jend. Ahmad Yani (Cikampek),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0441553778905977
+518,Jl. Raya Jatinangor (Jatinangor),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024240245010355106
+519,Jl. Raya Tanjungsari (Tanjungsari),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03344569294755787
+520,Jalan Tol Subang - Dawuan,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.37919202784295836
+521,Bogor Outer Ring Road,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2868950585602356
+522,Jalan Tol Padalarang - Ciranjang,CA02060160,Rencana Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2485796879180215
+529,Batas Garut/Bandung - Limbangan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05465908296260324
+530,Jl. Raya Ciawi (Ciawi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020054276752003254
+531,Cileunyi - Nagreg 2,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05548902611941235
+544,Jl. Raya Limbangan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008587119170980907
+554,Jl. Jend. Sudirman,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02416298217998719
+532,Batas Tasikmalaya/Ciamis - Ancol,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08865692746446147
+533,Rajapolah - Batas Tasikmalaya/Ciamis,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03288384548730677
+534,Jl. Dr. Tobing (Tasikmalaya),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022720515270959526
+535,Jl. Perintis Kemerdekaan (Tasikmalaya),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.037421916895922586
+536,Jl. Sutisna Sanjaya (Tasikmalaya),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0172836386608616
+570,Jembatan Pasupati,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014448808626683457
+537,Jl. Garuda (Tasikmalaya),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05024236274280511
+538,Batas Depok - Bogor,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1221428964030148
+545,Gandaria - Cilodong/Batas Depok,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07974256962293916
+546,Batas Banten (Ciputat) - Batas Depok/Bogor,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06675631023547145
+571,Jl. Dipenogoro,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0104092950243282
+572, ,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001955884234799854
+547,Jl. Bhayangkara (Pelabuhan Ratu),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.029378656971767045
+548,Jl. Raya Cisolok (Pelabuhan Ratu),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017311841228369207
+549,Jl. Perintis Kemerdekaan (Cibadak),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013214507537908008
+550,Jl. Rumah Sakit,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0025909481128259778
+551,Jl. Raya Sukanagara (Sukanagara),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01818047714502532
+552,Jl. Raya Sukanagara (Sindangbarang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017590147311798806
+553,Jl. Jend. Sudirman,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024145420731626777
+573,Jalan Tol Jagorawi,CA02060160,Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.601141797548791
+555,Jl. Terusan Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01813231755333339
+556,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0010067874027665934
+557,Batas Bandung/Garut - Garut,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05813057713593282
+558,Jalan Lingkar Waduk Darma,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028714848874862423
+559, ,CA02060160, ,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0002644718420187293
+560, ,CA02060160, ,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0005508878905231669
+561,Jl. Siliwangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020533848938452493
+562,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008937549213974196
+563,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0002939953960079647
+564,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001317164564073436
+565,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0001689547094233375
+566,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00032917539881271096
+567,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008478355129674002
+568,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008026491543797782
+569,Jl. Pasteur,CA02060160,Jalan Kota/Kabupaten,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0011011840495777883
+574,Cilodong/Batas Depok-Bogor,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.030473214359442977
+575,Ciawi - Benda,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13328263619787653
+584,Jl. Siliwangi,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008378446185117688
+576,Jl. Raya Tajur (Bogor - Ciawi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04674537015989322
+577,Jl. Raya Ciawi (Bogor),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02044821696717993
+585,Cilodong - Bogor,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09915661708463623
+578,Ciawi - Cisarua,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08752205261786458
+579,Jl. Ir. H. Djuanda,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006258665144175009
+580,Jl. Otto Iskandardinata (Bogor),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006835045804485946
+581,Jl. Veteran (Bogor),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005499546935878418
+582,Jl. Kapten Muslihat (Bogor),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004771101260631447
+583,Jl. Pemuda,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008789172191731595
+586,Jl. Raya Kedunghalang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028799096948188
+587,Jl. Pajajaran,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.057934789042460716
+594,Cibadak - Parungkuda,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018376862590101715
+595,Jl. Raya Siliwangi (Cibadak),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014656459868471612
+596,Jl. Arief Rahman Hakim,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010662379507161536
+588,Cisaat - Cibadak (Sukabumi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09331433824151296
+597,Jl. Raya Cisaat,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.021140540010471023
+598,Jalan Tol Jakarta-Cikampek,CA02060160,Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.922101069200009
+599,Jl. Jend. Ahmad Yani,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028474915202102356
+589,Parungkuda - Cicurug,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08020793476141841
+590,Jl. Siliwangi (Cicurug),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011948094074240169
+591,Cicurug - Benda,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025632085578341395
+592,Jl. Siliwangi (Parungkuda),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008314637748364091
+593,Jl. Suryakencana (Cibadak),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01245158449652606
+600,Jl. Sultan Agung,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03215308744154143
+601,Jl. Dipenogoro (Bekasi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014057047943236582
+602,Jl. Cut Mutia (Bekasi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02804400096538929
+604,Jatinangor - Tanjungsari,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04462441879164466
+603,Tanjungsari - Sumedang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07433037895923764
+606,Jl. Raya Bandung,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04529080013769142
+692,Jl. Raya Cibitung (Cikarang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03127417910438495
+605,Cianjur - Cipanas,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14947077761409094
+731,Eks Jalan Tol Rajamandala,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018131578394615346
+607,Cianjur - Gekbrong (Batas Cianjur/Sukabumi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11277609906552705
+608,Jl. Ir. H. Juanda,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016151350678147006
+609,Jl. Dr. Muwardi,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018862861811069984
+618,Jl. Sindangbarang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.021804566136498543
+610,Jl. Dipenogoro (Tambun),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.036070996097466
+611,Sukabumi - Sagaranten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.40992848668298065
+612,Jl. Suryakencana,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001243654118135591
+613,Jl. Bhayangkara,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025412487109824817
+614,Cukul (Batas Bandung/Garut) - Cisewu - Sukarame -*,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5028292345243497
+615,Banjaran - Pangalengan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18640018098608652
+619,Jl. Raya Dramaga,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01619758740930049
+620,Jl. Gunung Batu (Bogor),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012737372357798149
+621,Jl. Raya Sindanglaya (Bandung),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.029088652966612796
+616,Pangalengan - Cukul (Batas Garut),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1173493885246459
+617,Bogor - Leuwiliang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15662660463511044
+622,Jl. Raya Rancaekek (Rancaekek),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01845962105135213
+623,Bandung - Cileunyi,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017822342558778247
+624,Jl. Raya Ujungberung,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020075779244825752
+625,Jl. Raya Cipadung,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011496673915428173
+626,Jl. Raya Cibitu (Bandung),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009782362304345388
+627,Jl. Raya Cileunyi (Cileunyi-Jatinangor),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005390785093620539
+668,Sumber - Mandirancan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03929665773957267
+628,Jl. Raya Cileunyi,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04210183462369859
+629,Jl. Raya Cipacing (Cileunyi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01402866816237776
+631,Jl. Pangeran Kornel (Sumedang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03338240069135671
+632,Sumedang - Cijelag,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2779423730300683
+633,Jl. Prabu Geusan Ulun (Sumedang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010735719460577959
+634,Jl. Abdurahman (Sumedang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012874175949202565
+635,Batas Subang/Karawang - Pamanukan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.28573613760204836
+636,Lohbener - Sewo,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3960491596381752
+630,Cileunyi - Nagrek 1,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10881957838877164
+669,Cilimus - Batas Kuningan/Cirebon,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02453554472741364
+670,Talaga - Kirisik (Batas Majalengka/Sumedang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.20707698519146145
+671,Jl. Cikampek - Batas Subang/Karawang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0008770490633344959
+637,Pamanukan - Sewo,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10482219856667421
+638,Jl. H. Syahbana (Pamanukan),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0034897239289162748
+642,Citarum - Cipeuyeum,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.036531102819183495
+679,Jl. Letjen Kosasih,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02381657119969922
+639,Citarum - Cianjur,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12921109706831183
+647,Jl. Raya Purwakarta (Padalarang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007566548350118868
+648,Jl. Surotokunto (Karawang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01978529002030403
+680,Jl. Raya Cibolang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014120786599260055
+681,Jl. KH. Sanusi,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010415621436491886
+682,Jl. Jenderal Ahmad Yani,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0015004333144643335
+640,Jl. Raya Rajamandala (Rajamandala),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14968970349409388
+641,Rajamandala - Citarum,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.026002081026116577
+653,Jl. Veteran/Tuparev (Purwakarta),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0175482012353662
+654,Cisomang - Purwakarta,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17150849603294496
+643,Jl. Soekarno-Hatta (Timur),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11164548715176047
+644,Jl. Raya Cibeureum,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03392421772160787
+645,Cisomang - Padalarang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2084212842040386
+646,Jl. Raya Padalarang (Padalarang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0296643845599308
+649,Karawang - Cikampek,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09795479430671516
+650,Bandung - Padalarang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0380215368440814
+651,Jl. Raya Cimahi (Cimahi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016231000348819996
+652,Jl. Raya Cibabat (Cimahi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022429420575062517
+661,Cikarang - Karawang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08414974385863375
+662,Jl. Bhayangkara (Bekasi),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013845814934353962
+663,Jl. Pangkal Perjuangan (Karawang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02053539775739594
+664,Jl. Tuparev I (Karawang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012660057061074984
+665,Jl. Jend. Ahmad Yani (Karawang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018335698148256654
+666,Jl. Bhayangkara I (Karawang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015342118860638252
+667,Jl. Prof. M. Yamin,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008928955408094316
+683,Jl. Fatahillah (Cikarang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02151533420006568
+672,Cikampek - Batas Subang/Karawang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06679933997191684
+673,Jl. Ir. H. Djuanda (Cikampek),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02369399878613978
+674,Jl. Raya Jatisari (Cikampek),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019109308871733077
+675,Jl. By Pass Jomin (Cikampek),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016867034075035627
+676,Jl. Jend. Sudirman (Cikampek),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02304096021229415
+689,Jl. Hasanudin (Tambun),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.027828401978662817
+677,Batas Karawang/Purwakarta - Sadang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09168229817423007
+678,Gekbrong (Batas Sukabumi/Cianjur) - Sukabumi,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09515477664736267
+690,Fly Over Cikarang (Cikarang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007674487080028319
+684,Cisarua - Puncak,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10032007518522071
+691,Jl. RE. Martadinata (Cikarang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010524709639485277
+685,Cipanas - Puncak,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06312485430646533
+686,Jl. Raya Cipanas,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009455789044829742
+687,Jl. Raya Cisarua,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009811167585336629
+688,Jl. Jend. Gatot Subroto (Cikarang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.030513540403050654
+693,Cirebon - Losari,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.25826028007830415
+738,Jl. Raya Jasinga,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012510479986757524
+694,Cirebon - Singakerta,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.16845699285867838
+705,Palimanan - Prapatan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07155477994653335
+695,Cirebon - Palimanan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07910500986306931
+696,Jl. Kapten Sadikun,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010028868553089633
+697,Jl. Kesunean,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024422731359765866
+698,Jl. Kalijaga (Cirebon),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01240028582218779
+699,Cijelag - Kadipaten,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02658803303406192
+706,Jl. Palimanan 1,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0009127074114024671
+707,Jl. Palimanan 2,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004370097799893663
+700,Jatiwangi - Kadipaten,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08363766615502329
+701,Jl. Raya Jamblang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00971414049456418
+702,Jl. Sisingamaharaja (Cirebon),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005428559201084434
+703,Jl. Benteng,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005740992555599792
+704,Jl. Yos Soedarso (Cirebon),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011320924341186096
+708,Jl. Raya Klangenan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010090010498990012
+892,Pajajaraan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020120007435070787
+709,Cadangpingan - Jatibarang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1254189253318817
+712,Singakerta - Karangampel,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09120905061664601
+893,Abdurahman Saleh,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009101098157252907
+894,Jl. Pajajaran-Bandara Husein,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010374123270959698
+710,Prapatan - Jatiwangi,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12270229563799173
+711,Karangampel - Lingkar Indramayu,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09883518432323017
+713,Ancol - Ciamis,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06959318611776578
+714,Jl. RE. Martadinata (Tasikmalaya),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022871192079394965
+715,Jatibarang - Lohbener,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07220586487400821
+716,Jl. Raya Indihiang (Indihiang),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02745852201427253
+717,Jl. Moch. Hatta (Tasikmalaya),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00925214493432854
+718,Jl. Jend. Ahmad Yani (Ciamis),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.044349928716769044
+721,Rajapolah - Tasikmalaya,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04094341176884637
+722,Jl. Raya Rajapolah (Rajapolah),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02372211004348798
+723,Malangbong - Batas Tasikmalaya/Garut,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0389636070128665
+724,Jl. Raya Malangbong (Malangbong),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00993448320391951
+725,Banjar - Batas Jawa Tengah,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0322921478890981
+719,Ciamis - Banjar,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15399320750598838
+726,Jl. Raya Majenang (Banjar),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022402234193793707
+720,Batas Tasikmalaya/Garut - Rajapolah,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.147538998440621
+727,Jl. Raya Banjar (Banjar),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024703329852562187
+728,Limbangan - Malangbong,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1433617269349832
+729,Kuningan - Cipasung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18191349043872282
+732,Karangampel - Jatibarang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15792482933728857
+733,Jl. Raya Ciamis (Tasikmalaya),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02620880593028647
+734,Tasikmalaya - Ancol,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009097206858322476
+1097,Jl. Ir. H. Juanda,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02506068202946309
+735,Jalan Tol Kanci,CA02060160,Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.20596501550626395
+736,Leuwiliang - Jasinga,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2352683087353778
+737,Jasinga - Cigelung,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.059868221453753236
+739,Cisolok - Cibareno (Batas Sukabumi/Banten),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0770305945616435
+740,Sp. Karang Hawu - Cikotok (Batas Banten),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.19473852234590724
+741,Simpang Karang Hawu - Cisolok,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03627945824955103
+742,Bagbagan - Jampang Kulon,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.49201119067836374
+806,Bagbagan - Pelabuhan Ratu (Jl. Raya Pelabuhan Rat*,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03179720620757807
+743,Jampang Kulon - Surade,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07722556843895736
+750,Bandung (Kopo) - Soreang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07304787233203215
+751,Nagreg - Batas Bandung/Garut,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024234748978504132
+744,Surade - Ujung Genteng,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1294578571259023
+745,Jampang Tengah - Kiara Dua,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3320174000225856
+756,Cidaun - Naringgul - Batas Cianjur/Bandung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.35541463529432155
+757,Ciwidey - Rancabali,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13931622940125762
+758,Jalan Raya Patenggang (Rancabali),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0037789937257240915
+821,Wanayasa - Batas Purwakarta/Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04187394935106692
+746,Batas Bandung/Garut - Garut,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12283253809095983
+775,Jl. Raya Batujajar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03866499801297513
+776,Cileungsi - Cibeet,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3973458243318952
+747,Garut - Batas Garut/Tasikmalaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14859098787813202
+748,Garut - Cikajang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.21501386368708714
+777,Cibarusah - Cibuncil,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012620606370289325
+749,Batujajar - Soreang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1441584149513253
+778,Cikarang - Cibarusah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.22422156580820615
+779,Majalengka - Talaga,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.21525765511165848
+780,Cikamurang - Jangga,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2939140431430481
+752,Cikembar - Jampang Tengah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12910233652205833
+753,Sukanagara - Sindangbarang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5280966286624119
+754,Cibeber - Sukanagara,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.28313767274664087
+755,Rancabali - Batas Cianjur,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17644807352122452
+759,Soreang - Ciwidey,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07136992243145049
+760,Jl. Raya Ciwidey,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01296317508656033
+761,Jl. Raya Soreang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05670964418102464
+781,Jl. Letjend Suwarto (Banjar),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012929877299737057
+762,Cikajang - Sumadra,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1133346877251129
+763,Cikajang - Pameungpeuk,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5110614239581962
+764,Batas Garut/Tasikmalaya - Singaparna,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2235487317197341
+787,Jl. Kartini (Bekasi),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01947738474441095
+765,Parung - Batas Tanggerang/Bogor,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07438224593588616
+766,Jl. Mayor Oking (Cibinong),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03005536115519796
+767,Jl. Mayor Oking (Citeureup),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00947747827274576
+768,Jl. Raya Leuwiliang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011413760754006536
+769,Cibadak - Cikidang - Pelabuhan Ratu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3244383294439053
+770,Jl. Siliwangi (Pelabuhan Ratu - Sp. Kr. Hawu,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010354675750709894
+771,Jl. Raya Citepus (Pelabuhan Ratu),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06748564462556905
+772,Jl. Kidang Kencana (Pelabuhan Ratu),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015074243591990012
+773,Sukabumi - Cikembar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02829208961538951
+774,Cikembang - Bagbagan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.29650435241714485
+791,Pameungpeuk - Cilauteureum,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.043935987618356084
+782,Jl. Raya Batulawang (Banjar),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.047024099460616475
+783,Tanjung Pura - Batujaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3697238904412955
+784,Subang - Batas Bandung/Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.24684566702071908
+785,Jl. Raya Lembang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01795790118250882
+786,Jl. Raya Pelabuhan (Sukabumi),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07666063798653856
+788,Lembang - Batas Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07091716567164054
+795,Sp. Purwakarta - Jatilluhur,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07609143865728463
+796,Jl. Kapten Halim,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013958340094551821
+789,Sumedang - Situraja,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12180098659257092
+790,Sumedang - Cikaramas (Batas Subang/Sumedang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18956916363837478
+792,Leles - Cibatu - Sasakbeusi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.16276416447937306
+793,Jalan Cagak - Cikaramas (Batas Subang/Sumedang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.19689378279296021
+794,Jalan Tol Padaleunyi,CA02060160,Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.531840741079453
+1137,Jl. Sukajadi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02284973105267117
+797,Purwakarta - Wanayasa,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17750722776307853
+1138,Jl. Sukawangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001558029304387016
+798,Pagaden - Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10900546245441751
+799,Subang - Bantarwaru (Batas Subang/Indramayu),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0808862049747489
+830,Cibubur - Cileungsi (Depok),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025554219912424084
+800,Jalan Cagak - Batas Subang/Purwakarta,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11781987034556105
+801,Jl. Wanayasa,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008824278645790579
+802,Cikijing - Cipasung (Batas Kuningan/Majalengka),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017634325368442737
+803,Selajambe - Cibogo - Cibeet (Via Jalan Baru),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3599945295692981
+804,Cimaragas - Banjar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08070393309226309
+805,Kemang - Kedunghalang ( Jl. Soleh Iskandar),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07117030228171928
+807,Cibadak - Cikembang,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06773225623660804
+808,Jl. A. Yani (Pagaden),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.031207717038732884
+809,Jl. Raya Kamarung (Pagaden),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008930773094078921
+831,Cibubur - Cileungsi (Bekasi),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02794972610646813
+810,Jl. Pamanukan - Pagaden,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15871154994500206
+811,Subang - Batas Purwakarta/Subang (Cipeundeuy),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.22891783360517656
+812,Jl. Mesjid Agung (Subang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0034965471149323254
+813,Cikamurang - Bantarwaru (Batas Indramayu/Subang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.24857960743782595
+814,Jl. Sukajadi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.026332640844743956
+1139,Jl. Moh. Toha,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.024607807735513503
+815,Cimareme - Batujajar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03537005348835177
+816,Jl. Kopo,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0179272262425364
+817,Jl. Moh. Toha,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013303419220282124
+818,Jl. Pasirkaliki,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019816209146433936
+832,Cibubur - Cileungsi (Bogor),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.040156395176951805
+1140,Jl. P. Diponegoro,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010650246443944996
+819,Bandung - Lembang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03254783208984582
+820,Purwakarta - Batas Karawang/Purwakarta (Curug),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10204560814072801
+834,Jl. Perintis Kemerdekaan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028197095416133546
+822,Sadang - Cipeundeuy (Batas Purwakarta/Subang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11132590941901048
+835,Pasirhayam - Sp3. Perintis Kemerdekaan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006595839806936274
+836,Jl. Siliwangi (Bekasi),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05985414140492496
+823,Kosambi - Batas Karawang/Purwakarta (Curug),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10466192991600813
+824,Jl. Didi Sukardi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012420213916751266
+825,Jl. Raya Baros,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.029601695532942274
+826,Jl. Otto Iskandardinata,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012287878987927792
+1141,Jl. W. R. Supratman,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01567396577003832
+827,Spg 3 Perintis Kemerdekaan (Pasar Hayam) - Cibeber,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09208424639173379
+828,Jl. Raya Cibeber,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02185281360049087
+829,Bekasi - Narogong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03969930391284117
+833,Narogong - Cibinong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18404604787816217
+837,Weru - Sumber,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06674057310719678
+838,Cirebon - Halimpu (Batas Kuningan/Cirebon),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1334812147786271
+839,Ciledug - Losari,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0963407400672734
+840,Caracas - Mandirancan (Batas Kuningan/Cirebon),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08508892403000749
+900,Majalaya - Cijapati,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04747819287043072
+841,Sumber - Batas Majalengka/Cirebon,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08758591682152236
+843,Kuningan - Cilimus,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10424642629371544
+1098,Jl. Gubernur Sewaka,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.035129580372884564
+842,Batas Majalengka/Cirebon - Cigasong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17829148992208815
+1105,Pondok Datar - Bts. Cianjur.,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012129541323923307
+844,Olered - Luragung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07675214733199467
+845,Ciawigebang - Waled,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15845557920484654
+1106,Jl. Terusan Buahbatu - Bojongsoang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01718979326427066
+846,Kuningan - Ciawigebang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1095258210070045
+847,Waled (Batas Kuningan/Cirebon) - Ciledug,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07275122317570581
+853,Jl. Soekarno-Hatta (Barat),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.054630286385038584
+848,Situraja - Darmaraja,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10509586445037782
+854,Jl. Nurtanio (Bandung),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009689197437547405
+855,Jl. Elang Raya (Bandung),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004320118909247157
+856,Jl. Rajawali Barat (Bandung),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009003615028041473
+1001,Cikembar - Cikembang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.031671259738197996
+849,Majalengka - Kadipaten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12331461744093675
+880,Jalan Tol Cipularang,CA02060160,Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5286147544155821
+1002,Jl. Ry. Sagaranten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00502931098069828
+1003,Sp. Karang Hawu - Cikotok,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1948712137629927
+850,Cijelag - Cipanas Lama (Batas Indramayu/Sumedang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17792386984598527
+851,Cinunuk - Cileunyi (Jl. Laboratorium),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011617957762416755
+852,Parakan Muncang - Nagrog (B,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03833677422080759
+857,Darmaraja - Wado (Batas Sumedang/Garut),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1279196318084892
+905,Jl. Tole Iskandar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03073283084148761
+858,Wado - Kirisik (Batas Sumedang/Majalengka),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10160948082907122
+859,Talaga - Cikijing,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06773807537193233
+860,Batas Majalengka/Indramayu - Jatibarang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1274618565130758
+861,Cipanas Lama (Batas Indramayu/Sumedang) - Cikamur*,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005041611862668015
+906,Jl. Margonda Raya (Depok),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.049126989887844794
+862,Singaparna - Tasikmalaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09925946275403173
+863,Cikijing - Cageur (Batas Ciamis/Majalengka,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.047162817400184326
+864,Kadipaten - Batas Majalengka/Indramayu),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.23629512851013365
+865,Tasikmalaya - Karangnunggal,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.33976188867310697
+866,Ciamis - Kawali,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17347442044556288
+907,Jl. Akses UI (Depok),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.029805810115905194
+867,Tasikmalaya - Manonjaya - Panaekan/Goler,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15221061567115096
+868,Jl. Otto Iskandardinata (Tasikmalaya),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004130940874554114
+869,Jl. Dr. Sukarjo (Tasikmalaya),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006653168434049711
+870,Jl. PHH. Mustofa (Tasikmalaya),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022861856157663993
+871,Malangbong - Batas Garut/Sumedang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07713366726207747
+872,Kawali - Cageur (Batas Ciamis/Kuningan),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2156992605901525
+873,Jl. Parungsari (Banjar),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004745641913615204
+874,Cipatujah - Kalapagenep,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.37533372749779514
+883,Kalipucang - Majingklak,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07626705340403384
+884,Sumadra - Bungbulang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3304782244540563
+875,Cimerak - Kalapagenep,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1120863996187526
+876,Pangandaran - Cimerak,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.33982091926504554
+877,Karangnunggal - Cipatujah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.24700432003940095
+885,Jalan Tol Pondok Indah,CA02060160,Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.25457888799619377
+886,Jl. Pilang Sari (Cirebon),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016357366762348398
+887,Jl. Brigjen. Dharsono 1,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03683858950536839
+1163,Jl. Ir. H. Juanda,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.021802093802557567
+878,Kalipucang - Pangandaran,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12646899770680123
+879,Jl. Raya Pangandaran (Pangandaran),CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01782664488290943
+881,Jalan Tol Dalam Kota,CA02060160,Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06101085575090877
+882,Jalan Tol Jatiasih - Cikunir,CA02060160,Jalan Tol,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05430001812243426
+888,Jl. Jend. Ahmad Yani,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03518311488486906
+889,Jl. Slamet Riyadi,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0019093767059097091
+890,Jl. Panyindangan,CA02060160,Jalan Nasional,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.002571418282561017
+895,Jl. Dr. Setiabudi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.055334904255602876
+896,Jl. Sukawangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0015580290187813086
+897,Jl. Terusan Buah Batu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02018572078898823
+898,Jl. Batas Cimahi - Cisarua - Lembang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12081295925670923
+899,Buahbatu - Bojongsoang - Sp. Munjul,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.025701821262632946
+1210,Jl. Cimanuk,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02214623756991278
+901,Cijapati - Batas Bandung/Garut,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08786826578294434
+902,Jl. Kolonel Masturi (Cimahi),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03624159229287851
+903,Parung Panjang - Bunar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.24469181035979362
+904,Jl. Moch Toha (Parung Panjang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01796670563293146
+908,Cikembar - Cikembang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0924432823717633
+912,Cidaun - Cisela,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08894810973275494
+909,Surade - Tegal Buleud,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2699696473129663
+910,Sindangbarang - Agrabinta - Tegalbuleud,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4242440051656934
+911,Sindangbarang - Cidaun,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.22977590045179086
+1211,Jl. Merdeka,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.002162733140348442
+913,Kadungora - Batas Bandung/Garut (Cijapati),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1040984185988304
+1007,Mundu - Gopala,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05614517939669719
+1008,Jampang Tengah - Kiara Dua,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.40848880766392176
+914,Cijayana - Rancabuaya - Cilaki,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1741641425376325
+1009,Cikamurang - Bantarwaru,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.27869648392686397
+1010,Jl. Lingkar Mesjid Raudatul Irvan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001852093291739014
+1011,Bts. Sumedang/Indramayu - Cikamurang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005895537233374203
+1012,Cibadak - Cikidang - Pelabuhan Ratu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3103895819806696
+1013,Jangga - Cikamurang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3155983304840281
+915,Sp. Cilauteureum - Cijayana,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18154593462956298
+916,Pameungpeuk - Miramareu - Cikaengan,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2826989591954409
+917,Cipatujah Cikaengan,CA02060160,Jalan Non Status,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11812749651877956
+918,Kalipucang - Batas Jabar/Jateng,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006613592599600233
+921,Cibingbin - Banjarharja,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04376896016206646
+919,Panaekan/Goler - Cimaragas - Batas Kota Banjar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0706399828814045
+922,Ciledug - Bantarsari (Batas Jabar/Jateng,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01231867877499864
+924,Sp. Jl. Tole Iskandar - Pondok Rajeg,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.051456127814839596
+1034,Jl. Ry. Baros,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0329382969057845
+920,Luragung - Cibingbin,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13947628169361181
+936,Jl. Proklamasi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014660920187393605
+1212,Kiarakohok - Cilauteureun,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01955717422535748
+1213,Sumadra - Bungbulang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3067916912242809
+923,Lebakjati - Rancakalong - Selaawi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1057290908480573
+1214,Jl. Bratayuda,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006205620740108599
+1215,Jl. Suherman,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013879197211133986
+925,Pondok Rajeg - Harapan Jaya - Cibinong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07832985603946935
+948,Sumber - Bts. Majalengka/Cirebon,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.060269998860720056
+926,Pasir Gombong - Lemahabang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14030877684581022
+949,Jl. Pahlawan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02804623224164333
+950,Jl. Nyi Ageng Serang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00410602263629972
+927,Jl. Ry. Cimaragas,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0756738501388001
+928,Jl. Otista,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02711448068426399
+929,Jl. Ciledug,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008327266053297118
+930,Jl. Jend. Sudirman,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0499902531594032
+931,Jl. Perintis Kemerdekaan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005869716245713385
+932,Garut - Cikuray,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12192715455576045
+956,Jl. Merdeka Utara,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008660230307951874
+957,Jl. Merdeka Barat,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008373961623824314
+933,Malangbong - Batas Sumedang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07749615946357197
+937,Panaekan/Goler - Cimaragas,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07347345646644275
+958,Jl. Siliwangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02563875807573484
+934,Sp. Genteng - Sp. Talegong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06338998259806065
+935,Sp. Talegong - Cisewu - Sukarame - Rancabuaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4203247712023393
+938,Warudoyong - Sp. 3 Winduraja,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18227983730289868
+939,Kosambi - Curug,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10653404197489785
+940,Tanjungpura - Batujaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.32526424931651887
+941,Palumbonsari - Johar - Tegalloa,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.31581058116995187
+942,Jl. Pangeran Cakrabuana,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.041186027401897564
+943,Weru - Sumber (Jl. Fatahillah),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.057613563562992465
+944,Tegalloa/Loji - Baged/Jagatamu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0609607003304816
+945,Sumber - Mandirancan (Jl. P. Kejaksan),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04230687398156731
+946,Jl. Dewi Sartika,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03180550406747041
+947,Jl. Sultan Agung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009152786928280756
+959,Waled - Ciledug,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03241659440871644
+960,Jl. Basuki Rahmat,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007306325127685916
+951,Budur - Susukan - Tegalgubug,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07919907042641428
+952,Curug - Purwakarta,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07188367123986149
+953,Ciledug - Bantarsari,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013753494334826219
+962,Jl. Wanayasa,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013582486751444411
+1041,Cibingbin - Penanggapan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028323114307977418
+954,Sadang - Bts. Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11084119820193557
+955,Ciledug - Losari,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09902827490424146
+961,Purwakarta - Wanayasa,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18078971046626716
+963,Sp. Purwakarta - Jatiluhur,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06328483406407404
+964,Wanayasa - Bts. Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04765748108623268
+965,Jl. Kapten Halim,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012299030791350099
+966,Jl. Mesjid Agung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004007858756197325
+969,Jl. Oto Iskandardinata,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.023400003466195723
+970,Jl. Ry. Kamarung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012986256455695606
+971,Jl. H. Ikhsan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0036855245020450517
+967,Subang - Bantarwaru,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09114948385388667
+968,Tegalgubug - Arjawinangun - Jagapura,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.16099291470017582
+972,Pagaden - Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07900635495453223
+973,Jl. Kasepuhan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0019490105593237936
+974,Jl. Kapten Hanafiah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009924990059661395
+975,Jl. Ariodinoto,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0021228122782188793
+976,Bts. Purwakarta - Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2300751886341274
+977,Jl. Nyi Mas Gandasari,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00943102988937512
+978,Jl. Mayjen. Sutoyo,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010118552731888832
+984,Jl. Kapten Tendean,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01666591734930403
+985,Jl. Cagak - Cikaramas,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2036907100741458
+1042,Jl. Garuda,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02168890723562249
+979,Jl. Cagak - Wanayasa,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11839611894242902
+980,Jl. S. Parman,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0013028530777182794
+981,Jl. Ry. Sukamelang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013729116579770335
+982,Jl. Lawanggada,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0021100212298253993
+983,Jl. Ion Martasasmita,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010033465229689962
+986,Pamanukan - Pagaden,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1730041930059761
+987,Jl. Arief Rahman Hakim,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008793691920165452
+992,Jl. Dangdeur,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007083441253957516
+993,Jl. Kesambi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0199397866747692
+988,Kalijati - Sukamandi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.19732818558923634
+989,Subang - Bts. Kab. Bandung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2442365011141869
+990,Jl. Kalitanjung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01787485538665447
+991,Jl. Jend. A. Yani,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015410196667707264
+994,Jl. Jend A. Yani,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.040547448355643986
+995,Jl. Pulasaren,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006598608677316127
+996,Jl. Ir. Sutami,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017385609276638157
+997,Waluran-Mareleng-Palangpang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.31101791256105066
+998,Jl. Gudang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0051073856858814045
+999,Sagaranten - Tegal Buleud,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.37636371041425776
+1000,Cikembar - Jampang Tengah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06296134028228928
+1004,Sukabumi - Cikembar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08784747389705402
+1005,Jl. Bhayangkara,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02824756883465123
+1006,Sukabumi - Sagaranten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4117977451858954
+1049,Jl. Prabu Taji Malela,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01547973788282135
+1014,Jl. Lingkar Sukabumi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03899302529024307
+1015,Jl. Letnan Joni,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014220088936627693
+1016,Jl. Siliwangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005018366721252798
+1017,Sp. 3 Loji - Cibutun,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0660451181908311
+1018,Jl. Jend. A. Yani,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0021798137677803654
+1019,Balewer - Puncak Darma,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02643133428560725
+1020,Karangampel - Jatibarang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1532558477744157
+1027,Pakembangan - Bojong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07350991330587345
+1028,Jl. LLRE. Martadinata,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03387261924840839
+1021,Palangpang - Puncak Darma,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04365202990997316
+1022,Patrol - Haurgeulis - Bantarwaru,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.29318285224641805
+1023,Cibutun - Balewer,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1433640693113704
+1024,Jl. Mayor Dasuki,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017173319642286064
+1025,Bts. Majalengka/Indramayu - Jatibarang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.15941834436535607
+1026,Pekandangan-Jatibarang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10589775312125353
+1029,Ciawigebang - Jalaksana,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11120123932430417
+1030,Jl. Raya Ciawigebang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015392406749377904
+1031,Oleced - Luragung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07558454034987108
+1032,Jl. Raya Luragung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0017007926691675584
+1050,Jl. Lingkar Sukabumi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022977230593171222
+1033,Sp. Surade - Ujung Genteng,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.20986392138229942
+1035,Kuningan-Ciawigebang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0715378236722484
+1036,Jl. R.H. Didi Sukardi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017508057584856004
+1037,Ciawigebang - Waled,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14738667283685777
+1038,Jl. Oto Iskandar Dinata,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00862022942367937
+1039,Luragung - Cibingbin,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14394926592488155
+1040,Jl. Jend. Ahmad Yani,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001500433651038092
+1043,Mandirancan - Pakembangan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05898747810962452
+1044,Jl. Sarasa,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01714002559470557
+1045,Jl. Siliwangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015655429364025357
+1046,Jl. Pembangunan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02282908662182922
+1047,Jl. Ry. Situraja,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012794397697301974
+1048,Jl. Lingkar Sukabumi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019237019938999116
+1051,Wado - Batas Garut,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0836903222195584
+1052,Jl. Cemerlang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03214694739989258
+1059,Jl. Ry. Pelabuhan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04773598892582813
+1053,Wado - Kirisik,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09905846379447013
+1054,Jl. Lingkar Sukabumi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022142207026643764
+1060,Jl. Sejahtera,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015692099121269225
+1055,Situraja - Darmaraja,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09798312340383081
+1066,Jl. KH. Abdul Halim,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.045839792162748715
+1069,Parapatan - Leuwimunding,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04734495555084359
+1056,Cijelag - Cikamurang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18982306416132294
+1057,Lebakjati - Rancakalong - Selaawi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1638864664587253
+1058,Parakan Muncang - Warung Simpang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08232099620428202
+1067,Leuwimunding - Rajagaluh,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.046877278698171466
+1061,Sumedang - Situraja,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.10361270572448583
+1062,Sumedang - Cikaramas,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.18711344551489673
+1063,Jl. Kasturi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012033074575483922
+1064,Jl. Pasar Balong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.002835223863502826
+1068,Parapatan - Budur,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012370541161378017
+1070,Jl. KH. Abdul Halim,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006327532183064632
+1065,Sumber - Cigasong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17752800268088878
+1085,Jl. Ry. Singaparna,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022108363039623054
+1086,Cikuray - Singaparna,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.22003910589191714
+1071,Talaga - Cikijing,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05247801912200701
+1072,Majalengka - Kadipaten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013039605281581578
+1073,Jl. Cipeucang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005424016830423273
+1074,Majalengka - Kadipaten,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05845626757606954
+1075,Talaga - Kirisik,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1906329883782636
+1076,Jl. Jend. Sudirman,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006615549515748256
+1077,Jl. Jend. A. Yani,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020284467713705102
+1092,Jl. Letnan Harun,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018424767773863582
+1078,Kadipaten - Jati Tujuh,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.21597944383368764
+1079,Majalengka - Talaga,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.19185101925573317
+1093,Jl. Brigjen Wasita Kusumah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020178682855002752
+1080,Kalipucang - Majingklak,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06335924510298971
+1081,Jl. Bandara Nusawiru,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018204226656219197
+1082,Jl. Ry. Karangnunggal,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008458854385217558
+1083,Jl. Pasar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001606107970295573
+1084,Sp.3 Pamoyanan - Suryalaya - Warudoyong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0845642918144395
+1087,Singaparna - Tasikmalaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.08049798466251357
+1088,Jl. Ry. Cipatujah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010606415836770173
+1094,Jl. Garuda,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.046900080568740767
+1095,Jl. Perintis Kemerdekaan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018455995436372385
+1096,Tasikmalaya - Karangnunggal,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3687446015625903
+1089,Tasikmalaya - Manonjaya - Panaekan/Goler,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.14862785093867253
+1090,Karangnunggal - Cipatujah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1992224108545185
+1091,Cisumur - Garuda (Let. Jen. Mashudi),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05849480783808868
+1099,Nagreg - Bts. Garut,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.021503578327628906
+1100,Jl. Ry. Banjaran,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02676999761793741
+1101,Jl. Ry. Dayeuh Kolot,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03509026360737202
+1102,Jl. Ry. Laswi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.030125693526901316
+1103,Bojongsoang - Sp. Munjul (Jl. Siliwangi),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.047166444447760594
+1104,Banjaran - Pangalengan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1768186850713059
+1107,Jl. Ry. Laswi - Majalaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.046757812271582946
+1108,Kopo - Soreang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09259202017310837
+1142,Jl. Peta,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0223494133465856
+1109,Dayeuh Kolot - Banjaran,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07225220712951706
+1110,Pangalengan - Cukul,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1318038722991169
+1111,Jl. Ry. Cisewu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.004894849871130609
+1112,Sp.3 Panenjoan - Sawahbera,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04727480786110159
+1143,Jl. Cicendo,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0055419350166909746
+1144,Jl. Cilaki,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0019500945399869721
+1145,Jl. Ahmad Yani,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0049136031312846645
+1113,Sp. Munjul - Ciparay,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05179580668538752
+1114,Parakan Muncang - Sp.3 Panenjoan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.016498851437692336
+1115,Nanjung - Patrol,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.051157441480720954
+1116,Cipamokolan - Sp. Manirancan - Jl. Lingkar Luar Majalaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13712106384065184
+1146,Jl. Kopo,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.027960362510383106
+1147,Jl. Depan LAN,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0011708999004450345
+1148,Jl. Cimandiri,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0030641214417316703
+1149,Jl. Pasirt Kaliki,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0034829097939861114
+1150,Jl. Aria Jipang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0020090023682561805
+1117,Majalaya - Sawahbera - Cijapati,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13436049554607102
+1118,Cimahi - Cisarua - Lembang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.126100639665047
+1119,Sp. Orion - Cihaliwung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019657182802488876
+1120,Bts. Kota Bandung - Lembang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03400364073653721
+1121,Jl. Ry. Lembang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017855643392324646
+1151,Jl. Buah Batu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.015417087758871607
+1152,Jl. Terusan Buah Batu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.020331726611297396
+1153,Jl. BKR,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01997735893285653
+1122,Lembang - Maribaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0473277282300646
+1123,Jl. Grand Hotel,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008964662858844149
+1133,Jl. Setiabudi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04045305786674005
+1124,Padalarang - Sp. Cisarua,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06863152159874823
+1125,Jl. Panorama,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0030206690614934047
+1126,Rajamandala - Cipeundeuy - Cikalongwetan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2213598240386319
+1127,Rajamandala - Jbt. Citarum Lama,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02566500682907641
+1134,Jl. Kebon Kawung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005968707391835075
+1135,Jl. Pajajaran,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010374122895078747
+1136,Jl. Cilamaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0021815074634628615
+1154,Jl. Pasirkaliki,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005960559777242201
+1155,Jl. Gasibu Barat,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0019558841930766924
+1128,Lembang - Bts. Subang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07824107622859044
+1129,Jl. Terusan Pasir Koja,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010202229337007715
+1130,Jl. Pajajaran,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006952825040821391
+1131,Jl. Pelajar Pejuang 45,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013758797502619097
+1132,Jl. Laswi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010667603593021746
+1156,Jl. Sentot Alibasyah,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0019537892753250232
+1157,Jl. Gedebage Selatan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03082414479114142
+1158,Mekarmukti - Lemahabang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03300302724482644
+1159,Akses Cikarang Dry Port,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05898474451902457
+1160,Jl. Perjuangan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06217389468481643
+1162,Jl. Kartini,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.019477385163842825
+1161,Cibarusah - Mekarmukti,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.19031689718238828
+1164,Jl. Siliwangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09973213624187095
+1165,Pondok Rajeg-Jl. Harapan Jaya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.04614691230900875
+1166,Cariu-Jagatamu/Baged (Bts. Kab. Bogor/Karawang),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.058968883623281496
+1170,Jl. Mayor Oking,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03814398998815466
+1171,Narogong-Cileungsi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.05750293413941426
+1167,Cileungsi-Cibinong,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.12001900198639796
+1168,Jl. Moch. Toha,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022427272957477526
+1169,Cileungsi - Cibeet,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.40107468537685537
+1182,Jl. Pemuda,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01245892624809432
+1183,Jl. Siliwangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.00293654223544681
+1172,Batas Tanggerang/Bogor-Parung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.106442819456177
+1173,Jl. Mayor Oking,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.030055362097541078
+1174,Cibarusah-Cibucil,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013176107946072886
+1175,Parungpanjang - Bunar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.23400781322717315
+1176,Jl. Harapan Jaya-Bts. Kota Bogor,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.06961920424399869
+1177,Jl. Empang - R. Saleh Syarief Bustaman,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.003774263171232876
+1178,Jl. Pahlawan,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.023045441349586936
+1179,Jl. Kebon Pedes,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009273181301011268
+1180,Jl. Lawang Gintung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009478405092637008
+1181,Jl. Ir. H. Juanda,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0138281223419296
+1185,"Bts Kota Bogor-Sp. 3 Kedunghalang, Jl. Raya Bogor",CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017900026561443745
+1186,Jbt. Citarum Lama - Cihaur Wangi/Cipeuyeum,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03687266946153264
+1187,Jl. Raya Sukanagara,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.010899791529726194
+1188,Simpang Muara Cikadu - Sp. Pancuh Tilu,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03619153303913093
+1189,Selajambe - Cibogo - Cibeet,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.26015266450842445
+1190,Jl. Raya Cibeber,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0313574877350779
+1194,Sp3.P.Kemerdekaan (Pasir Hayam)-Cibeber,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.09729468255152272
+1195,Sukanagara - Sindangbarang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5408909663629631
+1196,Jl. Raya Sukanagara,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01983122291794585
+1197,Jl. Kolonel Masturi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03386413974130508
+1198,Jl. Baros,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011234534880608176
+1199,Simpang Leuwigajah - Nanjung,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01763526479714565
+1200,Jl. Gatot Subroto,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02013692462383415
+1201,Jl. Dewi Sartika,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.005670411207841805
+1202,Jl. Margonda Raya,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.001137647524204413
+1203,Jl. Siliwangi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012521774806235678
+1204,Jl. Tole Iskandar,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008784300127966731
+1205,Sp. Jl. Tole Iskandar - Pondok Rajeg (Bts Depok/Bogor),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0784388687312941
+1221,Cukul - Sp. Genteng,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.022611384736295724
+1222,Cikajang - Pameungpeuk,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.48452830360814303
+1223,Jl. Alternatif Kmp. Tenjowaringin (Salawu),CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.000366458632937214
+1206,Kadungora - Cijapati,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.07723188888361655
+1207,Jl. Ry. Pameungpeuk,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006647362974876723
+1208,Bungbulang - Sukarame,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.1325653753729993
+1209,Garut - Cikajang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.2087913955426713
+1216,Nagreg - Garut,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.13453995662188623
+1217,Kadungora - Cibatu - Sasakbeusi,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.17812076045501876
+1218,Cikajang - Sumadra,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.11501122090366267
+1219,Jl. Cimanuk,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0159113525004978
+1220,Jl. Ry. Cikajang,CA02060160,Jalan Provinsi,8dd62fbd-ffaf-4da7-9d6a-94d47d6a8dbd,SRGI 2013,,,,,,,,,,,,,,,,,,,,,,,,,,,0.028946453937236855

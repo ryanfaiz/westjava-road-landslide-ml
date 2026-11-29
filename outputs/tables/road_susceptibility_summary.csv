@@ -1,0 +1,5 @@
+Model,Mean Probabilitas,Median Probabilitas,Proporsi Rentan (p >= 0.5) %,File Raster
+Logistic Regression,0.4247,0.3122,35.3,susceptibility_road_logistic_regression.tif
+Random Forest,0.4212,0.4203,45.89,susceptibility_road_random_forest.tif
+SVM,0.4254,0.3132,36.53,susceptibility_road_svm.tif
+XGBoost,0.4304,0.4447,46.14,susceptibility_road_xgboost.tif

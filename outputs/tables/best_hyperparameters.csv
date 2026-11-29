@@ -1,0 +1,5 @@
+Model,Best CV ROC-AUC,Best Params,Saved Path
+Logistic Regression,0.8771,"{'clf__penalty': 'l2', 'clf__class_weight': None, 'clf__C': 10.0}",model_logistic_regression_tuned.pkl
+Random Forest,0.8763,"{'n_estimators': 100, 'min_samples_split': 10, 'min_samples_leaf': 2, 'max_depth': 5, 'class_weight': None}",model_random_forest_tuned.pkl
+SVM,0.8774,"{'clf__kernel': 'rbf', 'clf__gamma': 0.01, 'clf__class_weight': 'balanced', 'clf__C': 1.0}",model_svm_tuned.pkl
+XGBoost,0.8778,"{'subsample': 0.7, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.01, 'colsample_bytree': 1.0}",model_xgboost_tuned.json
