@@ -1874,7 +1874,11 @@
 
           const comparisonBody = document.getElementById('ml-comparison-tbody');
           comparisonBody.replaceChildren();
-          data.models.forEach(model => {
+          const orderedModels = [
+            ...data.models.filter(model => model.model === 'XGBoost'),
+            ...data.models.filter(model => model.model !== 'XGBoost')
+          ];
+          orderedModels.forEach(model => {
             const row = document.createElement('tr');
             const isBestModel = model.model === 'XGBoost';
             if (isBestModel) {
