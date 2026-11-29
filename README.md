@@ -109,24 +109,29 @@ Evaluasi menggunakan **5-Fold Spatial Block Cross-Validation** menghasilkan perb
 westjava-road-landslide-ml/
 ├── app.py                              # API FastAPI dan logika prediksi/pemrosesan spasial
 ├── data/
-│   ├── dataset_landslide_corridor_clean.csv
+│   ├── processed/
+│   │   └── dataset_clean_dedup.csv     # Data titik yang digunakan aplikasi
+│   ├── raw/
+│   │   └── chirps-v2.0.1981-2024.44yrs.tif  # Raster curah hujan yang digunakan aplikasi
+│   ├── batas_wilayah_jawa_barat/
+│   │   └── batas_wilayah_jawa_barat.{cpg,dbf,prj,shp,shx}
 │   └── shapefile_igt_2021_jalan_daerah_v2/
-│       └── data_1793852851_7e866142.{shp,shx,dbf,prj}
+│       └── data_1793852851_7e866142.{cpg,dbf,prj,shp,shx}
 ├── docs/
 │   ├── privacy.txt                     # Dokumen kebijakan privasi
 │   └── toc.txt                         # Dokumen ketentuan penggunaan
 ├── models/
-│   ├── landslide_model_lr.pkl          # Model Logistic Regression
-│   ├── landslide_model_rf.pkl          # Model Random Forest
-│   ├── landslide_model_svm.pkl         # Model Support Vector Machine
-│   ├── landslide_model_xgb.json        # Model XGBoost
+│   ├── model_logistic_regression_tuned.pkl
+│   ├── model_random_forest_tuned.pkl
+│   ├── model_svm_tuned.pkl
+│   ├── model_xgboost_tuned.json
 │   └── spatial_scaler.pkl              # StandardScaler untuk prapemrosesan
 ├── static/
 │   ├── index.html                      # Antarmuka WebGIS
 │   ├── favicon.ico
 │   └── logo.webp
-├── img/
-│   └── logo.webp
+├── notebooks/                          # Notebook analisis dan pemodelan
+├── outputs/                            # Hasil analisis notebook
 ├── Dockerfile                          # Image aplikasi Python
 ├── docker-compose.yaml                 # Orkestrasi layanan WebGIS
 ├── requirements.txt                    # Dependensi lingkungan lokal
@@ -185,7 +190,11 @@ Untuk menjalankan aplikasi dengan satu perintah tanpa menyiapkan environment Pyt
 docker compose up --build
 ```
 
-Aplikasi tersedia di `http://localhost:8000`. Untuk menghentikan dan menghapus container:
+Aturan `.dockerignore` mengecualikan notebook, hasil analisis, dan dataset yang hanya
+digunakan selama pemodelan agar tidak dikirim dalam build context. File runtime tetap
+disertakan: model, data bersih, raster curah hujan CHIRPS, shapefile jalan, dan batas
+wilayah. Aplikasi tersedia di `http://localhost:8000`. Untuk menghentikan dan
+menghapus container:
 
 ```bash
 docker compose down
