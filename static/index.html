@@ -1675,18 +1675,35 @@
         )
         : L.layerGroup();
 
+      function updateHeatLayerOptions(layer, blurScale) {
+        if (!map.hasLayer(layer) || typeof layer.setOptions !== 'function') return;
+        const radius = heatRadiusForZoom();
+        const blur = Math.round(radius * blurScale);
+        if (layer.options.radius === radius && layer.options.blur === blur) return;
+        layer.setOptions({ radius, blur });
+      }
+
+      function addHeatLayer(layer, blurScale) {
+        layer.addTo(map);
+        updateHeatLayerOptions(layer, blurScale);
+      }
+
+      function removeHeatLayer(layer) {
+        // leaflet.heat 0.2.0 can redraw against a cleared map reference.
+        if (layer._frame !== undefined && layer._frame !== null) {
+          L.Util.cancelAnimFrame(layer._frame);
+          layer._frame = null;
+        }
+        map.removeLayer(layer);
+      }
+
       let heatZoomFrame = null;
-      map.on('zoomend moveend', () => {
+      map.on('zoomend', () => {
         if (heatZoomFrame !== null) return;
         heatZoomFrame = requestAnimationFrame(() => {
-          const radius = heatRadiusForZoom();
-          if (typeof chirpsHeat.setOptions === 'function') {
-            chirpsHeat.setOptions({ radius, blur: Math.round(radius * 0.73) });
-          }
-          if (typeof slopeHeat.setOptions === 'function') {
-            slopeHeat.setOptions({ radius, blur: Math.round(radius * 0.68) });
-          }
           heatZoomFrame = null;
+          updateHeatLayerOptions(chirpsHeat, 0.73);
+          updateHeatLayerOptions(slopeHeat, 0.68);
         });
       });
 
@@ -1818,7 +1835,7 @@
         setGISStatus(d.status);
         updateParameterChart(d);
         updatePopup(sampleNodes.find(n => n.idx === idx));
-        map.setView([d.lat, d.lon], 12);
+        map.setView([d.lat, d.lon], Math.max(map.getZoom(), 12));
         setPredictionReady(true);
       }
 
@@ -1961,18 +1978,18 @@
       });
       document.getElementById('layer-chk-chirps').addEventListener('change', e => {
         if (e.target.checked) {
-          chirpsHeat.addTo(map);
+          addHeatLayer(chirpsHeat, 0.73);
           if (chirpsHeat._canvas) chirpsHeat._canvas.style.opacity = chirpsOpacity;
         } else {
-          map.removeLayer(chirpsHeat);
+          removeHeatLayer(chirpsHeat);
         }
       });
       document.getElementById('layer-chk-slope').addEventListener('change', e => {
         if (e.target.checked) {
-          slopeHeat.addTo(map);
+          addHeatLayer(slopeHeat, 0.68);
           if (slopeHeat._canvas) slopeHeat._canvas.style.opacity = slopeOpacity;
         } else {
-          map.removeLayer(slopeHeat);
+          removeHeatLayer(slopeHeat);
         }
       });
       document.getElementById('layer-chk-nodes').addEventListener('change', e => e.target.checked ? nodeGroup.addTo(map) : map.removeLayer(nodeGroup));
