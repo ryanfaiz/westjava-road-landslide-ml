@@ -345,4 +345,7 @@ def favicon():
 
 @app.get("/")
 def serve_ui():
-    return FileResponse(os.path.join(BASE_DIR, "static", "index.html"))
+    return FileResponse(
+        os.path.join(BASE_DIR, "static", "index.html"),
+        headers={"Cache-Control": "no-store"},
+    )
