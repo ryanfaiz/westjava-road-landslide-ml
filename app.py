@@ -36,7 +36,7 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 model_lr = joblib.load(os.path.join(MODEL_DIR, "model_logistic_regression_tuned.pkl"))
 model_svm = joblib.load(os.path.join(MODEL_DIR, "model_svm_tuned.pkl"))
 model_rf = joblib.load(os.path.join(MODEL_DIR, "model_random_forest_tuned.pkl"))
-model_xgb = xgb.XGBClassifier()
+model_xgb = xgb.Booster()
 model_xgb.load_model(os.path.join(MODEL_DIR, "model_xgboost_tuned.json"))
 
 df_clean = pd.read_csv(os.path.join(DATA_DIR, "processed", "dataset_clean_dedup.csv"))
@@ -81,7 +81,7 @@ spatial_tree = KDTree(gdf_pts[["latitude", "longitude"]].values)
 # Pre-compute probabilitas seluruh node & quantile cutoff
 X_pts_prep = gdf_pts[["elevation", "slope", "aspect_sin", "aspect_cos"]].copy()
 
-gdf_pts["prob_xgb"] = model_xgb.predict_proba(X_pts_prep)[:, 1]
+gdf_pts["prob_xgb"] = model_xgb.predict(xgb.DMatrix(X_pts_prep))
 
 q20, q40, q60, q80 = np.quantile(gdf_pts["prob_xgb"], [0.20, 0.40, 0.60, 0.80])
 
@@ -285,7 +285,7 @@ def predict_multimodel(req: PredictRequest):
         ("Logistic Regression", model_lr.predict_proba(input_raw)[0][1]),
         ("Support Vector Machine", model_svm.predict_proba(input_raw)[0][1]),
         ("Random Forest", model_rf.predict_proba(input_raw)[0][1]),
-        ("XGBoost", model_xgb.predict_proba(input_raw)[0][1]),
+        ("XGBoost", model_xgb.predict(xgb.DMatrix(input_raw))[0]),
     ]
 
     comparison = []
