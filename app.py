@@ -81,7 +81,6 @@ spatial_tree = KDTree(gdf_pts[["latitude", "longitude"]].values)
 # Pre-compute probabilitas seluruh node & quantile cutoff
 X_pts_prep = gdf_pts[["elevation", "slope", "aspect_sin", "aspect_cos"]].copy()
 
-gdf_pts["prob_lr"] = model_lr.predict_proba(X_pts_prep)[:, 1]
 gdf_pts["prob_xgb"] = model_xgb.predict_proba(X_pts_prep)[:, 1]
 
 q20, q40, q60, q80 = np.quantile(gdf_pts["prob_xgb"], [0.20, 0.40, 0.60, 0.80])
@@ -162,12 +161,12 @@ class PredictRequest(BaseModel):
 
 @app.get("/api/layers")
 def get_map_layers():
-    """Mengirim node prediksi LR dan vektor jalan provinsi ke Leaflet."""
+    """Mengirim node prediksi XGBoost dan vektor jalan provinsi ke Leaflet."""
     global MAP_NODES_CACHE
     if MAP_NODES_CACHE is None:
         nodes = []
         for idx, r in gdf_pts.iterrows():
-            risk = classify_risk(r["prob_lr"])
+            risk = classify_risk(r["prob_xgb"])
             nodes.append({
                 "idx": int(idx),
                 "lat": round(float(r["latitude"]), 6),
@@ -177,7 +176,7 @@ def get_map_layers():
                 "slope": round(float(r["slope"]), 2),
                 "rain": round(float(r["rainfall"]), 2),
                 "aspect": round(float(r["aspect"]), 2),
-                "lrProb": risk["prob_pct"],
+                "xgbProb": risk["prob_pct"],
                 "status": risk["status"],
                 "cls": risk["kelas"],
                 "color": risk["color"],
@@ -299,18 +298,19 @@ def predict_multimodel(req: PredictRequest):
             "status": info["status"],
         })
 
-    lr_info = comparison[0]
-    dss_status = lr_info["status"]
-    dss_color = classify_risk(models[0][1])["color"]
+    xgb_probability = next(prob for name, prob in models if name == "XGBoost")
+    xgb_info = classify_risk(xgb_probability)
+    dss_status = xgb_info["status"]
+    dss_color = xgb_info["color"]
 
     if dss_status == "AMAN" or dss_status == "STABIL":
-        dss = "Kondisi lereng tergolong stabil berdasarkan Logistic Regression. Pemeliharaan rutin dan pemantauan drainase tetap diperlukan."
+        dss = "Kondisi lereng tergolong stabil berdasarkan model terbaik XGBoost. Pemeliharaan rutin dan pemantauan drainase tetap diperlukan."
     elif dss_status == "WASPADA":
-        dss = "Potensi pergerakan tanah sedang berdasarkan Logistic Regression. Diperlukan penataan vegetasi akar dalam dan perbaikan lereng minor."
+        dss = "Potensi pergerakan tanah sedang berdasarkan model terbaik XGBoost. Diperlukan penataan vegetasi akar dalam dan perbaikan lereng minor."
     elif dss_status == "SIAGA":
-        dss = "Prioritas Tinggi berdasarkan Logistic Regression! Rekomendasi perkuatan lereng (shotcrete / soil nailing) & pembersihan drainase atas lereng."
+        dss = "Prioritas Tinggi berdasarkan model terbaik XGBoost! Rekomendasi perkuatan lereng (shotcrete / soil nailing) & pembersihan drainase atas lereng."
     else:
-        dss = "PRIORITAS UTAMA DINDING PENAHAN TANAH (RETAINING WALL)! Berdasarkan Logistic Regression, risiko kelongsoran sangat tinggi dan mengancam bahu jalan."
+        dss = "PRIORITAS UTAMA DINDING PENAHAN TANAH (RETAINING WALL)! Berdasarkan model terbaik XGBoost, risiko kelongsoran sangat tinggi dan mengancam bahu jalan."
 
     return {"models": comparison, "dss": dss, "dss_status": dss_status, "dss_color": dss_color}
 

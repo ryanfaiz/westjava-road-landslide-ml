@@ -585,7 +585,7 @@
 
           <!-- Layer Items -->
           <div id="layer-list" class="flex flex-col gap-gutter-sm" aria-label="Urutan layer peta">
-            <!-- Layer 1: LR Nodes -->
+            <!-- Layer 1: XGBoost Nodes -->
             <div id="toc-nodes" data-layer="nodes"
               class="bg-light-surface border border-border-crisp rounded p-gutter-sm flex flex-col gap-1.5">
               <div class="flex items-center justify-between gap-1.5">
@@ -597,7 +597,7 @@
                     class="w-3.5 h-3.5 rounded-sm border-border-crisp text-cobalt-blue focus:ring-cobalt-blue cursor-pointer">
                   <label for="layer-chk-nodes"
                     class="font-label text-label-md text-light-on-surface truncate cursor-pointer"
-                    data-design-text-token="label-md">Titik Prediksi Model LR (5-Kelas)</label>
+                    data-design-text-token="label-md">Titik Prediksi Model XGBoost (5-Kelas)</label>
                 </div>
                 <span class="w-2.5 h-2.5 rounded-full bg-risk-high shrink-0"></span>
               </div>
@@ -760,7 +760,7 @@
 
             <div class="border-t border-border-crisp pt-gutter-sm">
               <h3 class="font-title text-title-sm text-light-on-surface mb-2" data-design-text-token="title-sm">Kelas
-                &amp; Status Risk (LR)</h3>
+                &amp; Status Risk (XGBoost)</h3>
               <ul class="flex flex-col gap-1.5">
                 <li class="flex items-center justify-between">
                   <div class="flex items-center gap-2">
@@ -909,7 +909,7 @@
               </div>
               <div class="flex justify-between items-center">
                 <span class="font-body text-body-sm text-light-on-surface-variant"
-                  data-design-text-token="body-sm">Probabilitas LR</span>
+                  data-design-text-token="body-sm">Probabilitas XGBoost</span>
                 <span id="popup-prob" class="font-mono text-mono-sm text-light-on-surface tabular-nums"
                   data-design-text-token="mono-sm">68.42%</span>
               </div>
@@ -1121,12 +1121,12 @@
           </header>
           <div class="p-gutter-sm flex flex-col gap-1.5">
             <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">
-              Rekomendasi Pemeliharaan Lereng / Retaining Wall (LR Engine)
+              Rekomendasi Pemeliharaan Lereng / Retaining Wall (XGBoost Engine)
             </h3>
             <p id="dss-recommendation-text"
               class="font-body text-body-sm text-light-on-surface-variant text-pretty leading-relaxed"
               data-design-text-token="body-sm">
-              Hasil rekomendasi akan tampil setelah prediksi Logistic Regression dijalankan.
+              Hasil rekomendasi akan tampil setelah prediksi XGBoost dijalankan.
             </p>
           </div>
         </article>
@@ -1222,6 +1222,9 @@
         <div class="flex flex-col gap-gutter-md">
           <div class="p-gutter-sm bg-light-surface-container-low border border-border-crisp rounded">
             <h3 class="font-title text-title-sm text-light-primary mb-1">Cara Kerja Model Prediksi</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              XGBoost adalah model terbaik saat ini dan menjadi acuan prediksi pada peta serta rekomendasi DSS. Model lainnya tetap ditampilkan untuk perbandingan.
+            </p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm mt-2">
               <article>
                 <h4 class="font-label text-label-md font-bold text-light-primary">Logistic Regression</h4>
@@ -1707,7 +1710,7 @@
         });
       });
 
-      // Render titik prediksi LR
+      // Render titik prediksi XGBoost
       const nodeGroup = L.featureGroup();
       let nodeRadius = 4.5;
       let markerBatchIndex = 0;
@@ -1744,7 +1747,7 @@
         document.getElementById('popup-node-title').textContent = `Node #${node.idx} — ${node.cls}`;
         document.getElementById('popup-road-name').textContent = node.road;
         document.getElementById('popup-coords').textContent = `${node.lat.toFixed(5)}, ${node.lon.toFixed(5)}`;
-        document.getElementById('popup-prob').textContent = `${node.lrProb.toFixed(2)}%`;
+        document.getElementById('popup-prob').textContent = `${node.xgbProb.toFixed(2)}%`;
         document.getElementById('status-coords').textContent = `Lat: ${node.lat.toFixed(5)}, Lon: ${node.lon.toFixed(5)}`;
 
         const badge = document.getElementById('popup-badge');
@@ -1868,20 +1871,20 @@
           comparisonBody.replaceChildren();
           data.models.forEach(model => {
             const row = document.createElement('tr');
-            const isLogisticRegression = model.model === 'Logistic Regression';
-            if (isLogisticRegression) {
+            const isBestModel = model.model === 'XGBoost';
+            if (isBestModel) {
               row.className = 'border-l-4 border-cobalt-blue';
             }
             ['model', 'prob_pct', 'kelas', 'status'].forEach(key => {
               const cell = document.createElement('td');
               cell.className = 'px-2 py-1.5 font-body text-body-sm';
-              if (isLogisticRegression) {
+              if (isBestModel) {
                 cell.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container');
               }
-              if (isLogisticRegression && key !== 'model') {
+              if (isBestModel && key !== 'model') {
                 cell.classList.add('font-mono', 'font-bold', 'text-light-primary');
               }
-              if (isLogisticRegression && key === 'model') {
+              if (isBestModel && key === 'model') {
                 cell.classList.add('font-label', 'font-bold', 'text-cobalt-blue');
               }
               cell.textContent = key === 'prob_pct'
@@ -1898,7 +1901,7 @@
             const alertBadge = document.getElementById('dss-alert-badge');
             alertBadge.querySelector('span:last-child').textContent = data.dss_status;
             alertBadge.style.backgroundColor = data.dss_color || '';
-            alertBadge.title = 'Status DSS dihitung dari hasil Logistic Regression';
+            alertBadge.title = 'Status DSS dihitung dari model terbaik XGBoost';
           }
         } catch (error) {
           setGISStatus(error.message);
